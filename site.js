@@ -12,3 +12,18 @@ for(const a of bar.querySelectorAll('nav a'))if(a.getAttribute('href')===(locati
 let data;
 bar.querySelector('#find').onclick=async()=>{closeAll();dialog.showModal();input.focus();try{data??=await fetch('zoeken.json').then(r=>r.json());input.oninput()}catch{results.textContent='Zoeken is tijdelijk niet beschikbaar.'}};
 input.oninput=()=>{if(!data)return;const q=input.value.trim().toLowerCase();results.replaceChildren();for(const [url,title,text] of data){const pos=text.toLowerCase().indexOf(q);if(pos<0&&!title.toLowerCase().includes(q))continue;const a=document.createElement('a');a.href=url;a.textContent=title;if(q){const s=document.createElement('small');s.textContent=text.slice(Math.max(0,pos-45),pos+125);a.append(s)}results.append(a)}if(!results.children.length)results.textContent='Geen resultaten.'}
+
+/* Verwijder lege tekstblokken en dubbele regeleinden uit de export. */
+for(const block of document.querySelectorAll('main p,main h1,main h2,main h3,main li')){
+ if(!block.textContent.replace(/[\s\u200b\ufeff]/g,'')&&!block.querySelector('img,video,iframe')){block.hidden=true;block.style.setProperty('display','none','important');continue}
+ let previous=null,seen=false;
+ const walker=document.createTreeWalker(block,NodeFilter.SHOW_ELEMENT|NodeFilter.SHOW_TEXT);
+ const remove=[];
+ while(walker.nextNode()){
+  const node=walker.currentNode;
+  if(node.nodeName==='BR'){if(!seen||previous)remove.push(node);else previous=node}
+  else if(node.nodeName==='IMG'||(node.nodeType===3&&node.data.trim())){seen=true;previous=null}
+ }
+ if(previous)remove.push(previous);
+ remove.forEach(node=>node.remove())
+}
