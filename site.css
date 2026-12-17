@@ -22,30 +22,132 @@ dialog::backdrop{background:#0009}dialog button{color:#226e93;float:right;paddin
 @media(max-width:1300px){#open{display:block}#bar nav{display:none}#bar.shown nav{display:block;position:fixed;inset:56px 0 0 auto;width:min(360px,100%);overflow:auto;background:#212121}#bar nav>div{display:block;height:auto;white-space:normal}#bar nav a{display:inline-block;padding:13px}#bar nav button{float:right;width:44px;height:44px}#bar aside{position:static;width:auto;max-height:none;padding:0 0 0 14px}#bar aside a{display:block}#bar.shown{background:#212121}}
 @media(max-width:600px){#bar{padding:0 5px}#brand{font-size:15px!important}#brand img{width:38px;margin-right:6px}main h1{overflow-wrap:anywhere}}
 
-/* Gedeelde cursusopmaak */
-html body,body *,#bar *,dialog *{font-family:Arial,sans-serif!important;line-height:1!important;letter-spacing:normal!important}
-#bar nav a{font-size:15px}
-main section.LB7kq.yaqOZd{
- display:grid!important;place-items:center!important;box-sizing:border-box!important;
- background:linear-gradient(#1f202099,#1f202099),url("foto31.webp") center center/cover no-repeat!important;
- min-height:340px!important;height:auto!important;padding:64px 6% 24px!important
+
+/* Typografie en kleuren van de leesweergave in Prompts. */
+:root {
+  --tekst: #000;
+  --accent: #ad260f;
+  --rand: #dfcec6;
+  --zacht: #fffaf7;
+  --lichtrood: #fff0e8;
+  --lettertype: system-ui, -apple-system, "Segoe UI", sans-serif;
 }
-main section.LB7kq :is(.IFuOkc,.Nu95r,.CobnVe),main section.LB7kq::before,main section.LB7kq::after{display:none!important}
-main section.LB7kq div:not(.IFuOkc,.Nu95r,.CobnVe){display:contents!important}
-main section.LB7kq div::before,main section.LB7kq div::after{content:none!important}
-main section.LB7kq h1,main section.LB7kq h1 *{
- font-size:clamp(26px,3.3vw,46px)!important;font-weight:400!important;text-align:center!important;
- color:white!important;margin:0!important;padding:0!important;width:auto!important;max-width:1100px!important;overflow-wrap:anywhere
+html body { background: var(--zacht); color: var(--tekst); }
+html body, body *, #bar *, dialog * {
+  font-family: var(--lettertype) !important;
+  letter-spacing: normal !important;
 }
-main section:not(.LB7kq),main section:not(.LB7kq) div:not(.t3iYD,.IFuOkc),main :is(p,ul,ol,li){
- margin-block:0!important;padding-block:0!important;min-height:0!important
+#bar, #bar.dark, #bar:focus-within, #bar.shown {
+  background: #98210e;
 }
-main :is(p,ul,ol,li),main :is(p,li) :is(span,a,strong,em){font-size:16px!important}
-main :is(h1,h2,h3,h4,h5,h6){margin:0!important;padding:16px 0 6px!important;scroll-margin-top:60px}
-main h1,main h1 *{font-size:23px!important}
-main h2,main h2 *{font-size:20px!important}
-main :is(h3,h4,h5,h6),main :is(h3,h4,h5,h6) *{font-size:17px!important}
-main :is(h1,h2,h3,h4,h5,h6) *{font-weight:600!important}
-main p:empty,main br+br{display:none}
-main{padding-bottom:24px}
-@media(max-width:700px){main section.LB7kq.yaqOZd{min-height:210px!important}#bar nav a{padding:14px}}
+#bar nav a { font-size: .9rem; font-weight: 400; }
+#bar aside, #bar.shown nav { background: #98210e; }
+#bar aside a:hover, #bar aside a:focus-visible { background: #731808; }
+#results a, dialog button { color: var(--accent); }
+/* Gedeelde banner met de eigen paginatitel en een compactere hoogte. */
+main.QZ3zWd { padding: 72px 16px 24px !important; }
+main section.LB7kq.yaqOZd {
+  display: grid !important;
+  place-items: center !important;
+  box-sizing: border-box !important;
+  background: linear-gradient(#1f2020a6, #1f2020a6), url("foto31.webp") center / cover no-repeat !important;
+  min-height: 124px !important;
+  height: auto !important;
+  padding: 20px !important;
+  border-radius: 8px;
+  margin: 0 0 16px !important;
+}
+main section.LB7kq :is(.IFuOkc,.Nu95r,.CobnVe),
+main section.LB7kq::before, main section.LB7kq::after { display: none !important; }
+main section.LB7kq div:not(.IFuOkc,.Nu95r,.CobnVe) { display: contents !important; }
+main section.LB7kq div::before, main section.LB7kq div::after { content: none !important; }
+main section.LB7kq h1, main section.LB7kq h1 * {
+  color: #fff !important;
+  font-size: clamp(1.35rem, 3vw, 1.8rem) !important;
+  line-height: 1.2 !important;
+  font-weight: 700 !important;
+  text-align: center !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  width: auto !important;
+  overflow-wrap: anywhere;
+}
+/* De inhoud krijgt dezelfde leesstijlen als #weergave in Prompts. */
+main .UtePc {
+  max-width: 1152px;
+  margin-inline: auto !important;
+}
+main section:not(.LB7kq) {
+  background: #fff !important;
+  margin: 0 !important;
+  padding: 0 clamp(12px, 2.5vw, 28px) !important;
+  border-inline: 1px solid var(--rand);
+  box-sizing: border-box;
+}
+main section.LB7kq + section {
+  border-radius: 8px 8px 0 0;
+  border-top: 4px solid #d32b10;
+  padding-top: 12px !important;
+}
+main section:not(.LB7kq):last-child {
+  border-radius: 0 0 8px 8px;
+  border-bottom: 1px solid var(--rand);
+  padding-bottom: 20px !important;
+}
+main section:not(.LB7kq) :is(.LS81yb, .tyJCtd, .jXK9ad-SmKAyb, .JNdkSc-SmKAyb) {
+  margin-block: 0 !important;
+  padding-block: 0 !important;
+  min-height: 0 !important;
+}
+main section:not(.LB7kq) .IFuOkc { display: none !important; }
+main section:not(.LB7kq) :is(p,ul,ol,li) {
+  margin-block: 0 !important;
+  padding-block: 0 !important;
+  min-height: 0 !important;
+  overflow-wrap: anywhere;
+}
+main section:not(.LB7kq) :is(p,ul,ol,li),
+main section:not(.LB7kq) :is(p,li) :is(span,strong,em) {
+  color: var(--tekst) !important;
+  font-size: 1rem !important;
+  line-height: 1.48 !important;
+}
+main section:not(.LB7kq) a, main section:not(.LB7kq) a * {
+  color: var(--accent) !important;
+  text-decoration: underline;
+}
+main li::marker { color: var(--accent); font-weight: 700; }
+main section:not(.LB7kq) :is(h1,h2,h3,h4,h5,h6) {
+  margin: .95em 0 0 !important;
+  padding: 0 !important;
+  scroll-margin-top: 72px;
+}
+main section:not(.LB7kq) :is(h1,h1 *) {
+  color: var(--tekst) !important;
+  font-size: 1.5rem !important;
+  line-height: 1.2 !important;
+  font-weight: 700 !important;
+}
+main section:not(.LB7kq) :is(h2,h2 *) {
+  color: var(--accent) !important;
+  font-size: 1.13rem !important;
+  line-height: 1.32 !important;
+  font-weight: 700 !important;
+}
+main section:not(.LB7kq) :is(h3,h4,h5,h6,h3 *,h4 *,h5 *,h6 *) {
+  color: var(--accent) !important;
+  font-size: 1rem !important;
+  line-height: 1.4 !important;
+  font-weight: 700 !important;
+}
+main :is(pre,code), main pre * {
+  font-family: ui-monospace, Consolas, monospace !important;
+  font-size: .9rem;
+}
+main pre { overflow: auto; padding: .45rem; background: var(--zacht); }
+main blockquote { margin: .35em 0; padding-left: .8em; border-left: 3px solid var(--rand); }
+main p:empty, main br + br { display: none; }
+@media (max-width: 600px) {
+  main.QZ3zWd { padding-inline: 8px !important; }
+  main section.LB7kq.yaqOZd { min-height: 100px !important; }
+}
