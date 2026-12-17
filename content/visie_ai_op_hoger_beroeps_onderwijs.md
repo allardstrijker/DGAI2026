@@ -1,3 +1,5 @@
+<!-- {"tags": "Les", "parent_tag": "index/7_beleid", "order": 39} -->
+
 # Visie op AI in het Hoger Beroepsonderwijs {#h.h1v44bk3udlb_l}
 
 Beleidskader voor verantwoord, toekomstgericht en betekenisvol gebruik van AI

@@ -1,3 +1,5 @@
+<!-- {"tags": "Prompts", "parent_tag": "index/2_basisvaardigheden/21_prompting", "order": 10} -->
+
 ![Opdrachten](foto32.webp)
 
 <span id="inhoud-opdracht-ontwikkelen"></span>

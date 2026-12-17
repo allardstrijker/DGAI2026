@@ -1,3 +1,5 @@
+<!-- {"tags": "Toetsing", "parent_tag": "index", "order": 42} -->
+
 [Alle leerdoelen en referenties](?pagina=leerdoelen_en_referenties)
 
 # Beoordelaarshandleiding -- Portfolio-opdracht Digitale Geletterdheid en AI {#h.35qod6v7mhm_l}

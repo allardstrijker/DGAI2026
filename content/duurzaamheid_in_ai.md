@@ -1,3 +1,5 @@
+<!-- {"tags": "Les", "parent_tag": "index/4_ethiek", "order": 34} -->
+
 ## Lesdoel {#inhoud-lesdoel}
 
 **Lesdoel** De deelnemer kan duurzame keuzes maken bij het gebruik of ontwerp van toepassingen van AI.

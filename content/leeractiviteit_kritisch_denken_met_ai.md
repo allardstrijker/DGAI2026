@@ -1,3 +1,5 @@
+<!-- {"tags": "Les", "parent_tag": "index/5_kritisch_omgaan", "order": 36} -->
+
 ![Leeractiviteit: kritisch denken met AI](foto20.webp)
 
 ## Leeractiviteit: kritisch denken met AI {#h.oaqu248zcdaw_l}

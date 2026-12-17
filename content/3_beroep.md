@@ -1,3 +1,5 @@
+<!-- {"tags": "Les", "parent_tag": "index", "order": 28} -->
+
 **Cursusdoel** De deelnemer kan generatieve AI op een passende manier gebruiken binnen zijn of haar beroep.
 
 [Alle leerdoelen en referenties](?pagina=leerdoelen_en_referenties)

@@ -1,3 +1,5 @@
+<!-- {"tags": "Onderzoek", "parent_tag": "index/bronnen", "order": 46} -->
+
 ## Referentiekader voor digitale competenties voor docenten {#h.8notigh2uz8_l}
 
 Het [DigCompEdu-raamwerk](https://ec.europa.eu/jrc/en/digcompedu) is ontwikkeld als Europees referentiekader om de digitale competenties voor docenten te beschrijven. Het is breder dan het curriculum voor digitale geletterdheid. Het gaat dan over:

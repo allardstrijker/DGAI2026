@@ -180,3 +180,20 @@ aside { position: sticky; top: .75rem; max-height: calc(100dvh - 1.5rem); overfl
 .site-header {background:linear-gradient(#391308ac,#391308ac),url(foto31.webp) center/cover;}
 .content img {max-width: min(100%, 8rem);height:auto}
 @media(max-width:760px){.content img{max-width:3rem}}
+#filters {display:flex;flex-wrap:wrap;gap:.32rem;margin-top:.6rem}
+#filters button {font:inherit;font-size:.81rem;border:1px solid var(--border);border-radius:1rem;background:white;color:var(--accent);padding:.25rem .55rem;cursor:pointer}
+#filters button[aria-pressed=true] {background:var(--accent);border-color:var(--accent);color:white}
+#groepen .nav-block {margin-top:.7rem;padding:.7rem .75rem}
+.nav-block h2 {display:flex;justify-content:space-between;align-items:center;font-size:1rem;margin:0 0 .25rem}
+.nav-block h2 span {font-size:.8rem;background:var(--selected);padding:.1rem .45rem;border-radius:1rem}
+.nav-block ul {list-style:none;padding:0;margin:0}
+.nav-block ul ul {border-left:2px solid var(--border);padding-left:.4rem;margin-left:.4rem}
+.nav-block summary {cursor:pointer;font-size:.79rem;margin:.05rem 0 .3rem .6rem;color:var(--accent)}
+.page-row {display:flex;gap:.35rem;align-items:center;padding:.3rem .15rem;font-size:.86rem;line-height:1.35}
+.page-row:has([aria-current]) {background:var(--selected);border-radius:.35rem;font-weight:600}
+.page-row a:last-child {overflow-wrap:anywhere}
+.page-row .edit-icon {flex:none}
+.nav-path,.trail {font-size:.84rem;margin:.2rem 0 .5rem;line-height:1.5}
+.trail {font-size:.9rem}
+@media(max-width:760px){#site-menu{max-height:65vh;overflow:auto}}
+.nav-block .jump {display:block;margin-left:.6rem;font-size:.81rem}

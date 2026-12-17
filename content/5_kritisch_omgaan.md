@@ -1,3 +1,5 @@
+<!-- {"tags": "Les", "parent_tag": "index", "order": 35} -->
+
 **Cursusdoel** De deelnemer kan uitvoer van AI kritisch analyseren en beoordelen op betrouwbaarheid en toepasbaarheid.
 
 [Alle leerdoelen en referenties](?pagina=leerdoelen_en_referenties)

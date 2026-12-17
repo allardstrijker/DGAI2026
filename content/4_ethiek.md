@@ -1,3 +1,5 @@
+<!-- {"tags": "Les", "parent_tag": "index", "order": 30} -->
+
 **Cursusdoel** De deelnemer kan ethische, juridische en maatschappelijke aspecten van AI herkennen en hiernaar handelen.
 
 [Alle leerdoelen en referenties](?pagina=leerdoelen_en_referenties)

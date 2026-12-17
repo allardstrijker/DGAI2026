@@ -1,3 +1,5 @@
+<!-- {"tags": "Onderzoek", "parent_tag": "index/bronnen", "order": 48} -->
+
 # **AI-GO! Raamwerk voor AI-geletterdheid in het onderwijs** {#h.1h90yqv4zyhf_l}
 
 (samenvatting in documentstructuur)

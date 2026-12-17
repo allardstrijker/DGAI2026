@@ -1,3 +1,5 @@
+<!-- {"tags": "Toetsing", "parent_tag": "index/beoordelaarshandleiding", "order": 43} -->
+
 Je bent toetsdeskundige. Schrijf de inleiding van een beoordelingshandleiding.  Deze beoordelaarshandleiding bevat informatie voor het beoordelen van de beroepsbekwaamheid van studenten. 
 
 \

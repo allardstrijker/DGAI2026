@@ -1,3 +1,5 @@
+<!-- {"tags": "Les", "parent_tag": "index", "order": 37} -->
+
 **Cursusdoel** De deelnemer kan generatieve AI creatief inzetten voor innovatieve ideeën of oplossingen.
 
 [Alle leerdoelen en referenties](?pagina=leerdoelen_en_referenties)

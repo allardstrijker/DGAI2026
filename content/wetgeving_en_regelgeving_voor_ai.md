@@ -1,3 +1,5 @@
+<!-- {"tags": "Les", "parent_tag": "index/4_ethiek", "order": 32} -->
+
 ## Lesdoel {#inhoud-lesdoel}
 
 **Lesdoel** De deelnemer kan de relevante wetgeving en regelgeving rondom AI toepassen in beroepshandelingen. De deelnemer kan het belang van inclusie en het voorkomen van discriminatie bij het ontwerpen en gebruiken van AI-systemen beoordelen.

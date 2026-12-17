@@ -1,3 +1,5 @@
+<!-- {"tags": "Les", "parent_tag": "index/4_ethiek", "order": 33} -->
+
 ## Lesdoel {#inhoud-lesdoel}
 
 **Lesdoel** De deelnemer kan de maatschappelijke gevolgen van AI benoemen en duiden in relatie tot het eigen werkveld. De deelnemer toont een open houding en reflecteert kritisch op het eigen vermogen om AI te beheersen (zelfeffectiviteit bij het gebruik van AI) en is bereid de eigen praktijk aan te passen (NPULS Attituden).

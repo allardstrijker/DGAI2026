@@ -1,3 +1,5 @@
+<!-- {"tags": "Cursus", "parent_tag": "index", "order": 3} -->
+
 ## Cursusdoelen en lesdoelen {#cursusdoelen-en-lesdoelen}
 
 [Alle leerdoelen en referenties](?pagina=leerdoelen_en_referenties)

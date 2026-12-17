@@ -1,0 +1,11 @@
+---
+layout: null
+---
+{
+{% assign files = site.static_files | where_exp: "file", "file.path contains '/content/'" %}
+{% for file in files %}
+{% assign filename = file.path | remove_first: '/' %}
+{% capture source %}{% include_relative {{ filename }} %}{% endcapture %}
+{{ file.name | remove: '.md' | jsonify }}: {{ source | split: '-->' | first | remove_first: '<!--' | strip }}{% unless forloop.last %},{% endunless %}
+{% endfor %}
+}

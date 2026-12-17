@@ -1,3 +1,5 @@
+<!-- {"tags": "Les", "parent_tag": "index", "order": 5} -->
+
 **Cursusdoel** De deelnemer kan relevante digitale vaardigheden inzetten om effectief met AI-systemen te werken.
 
 [Alle leerdoelen en referenties](?pagina=leerdoelen_en_referenties)

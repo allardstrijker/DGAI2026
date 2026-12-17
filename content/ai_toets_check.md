@@ -1,3 +1,5 @@
+<!-- {"tags": "Prompts", "parent_tag": "index/2_basisvaardigheden/21_prompting", "order": 19} -->
+
 ![AI Toets check](foto15.webp)
 
 ### Beschrijving {#h.pgfho17oj80t_l}

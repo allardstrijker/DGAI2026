@@ -1,3 +1,5 @@
+<!-- {"tags": "Les", "parent_tag": "index", "order": 38} -->
+
 **Cursusdoel** De deelnemer kan bijdragen aan het opstellen en uitvoeren van visie of beleid rond AI in de organisatie.
 
 [Alle leerdoelen en referenties](?pagina=leerdoelen_en_referenties)

@@ -1,3 +1,5 @@
+<!-- {"tags": "Prompts", "parent_tag": "index/2_basisvaardigheden/21_prompting", "order": 13} -->
+
 ![Toetsvormen](foto3.webp)
 
 ### Naam {#h.8jw0sjqjqw0j_l}

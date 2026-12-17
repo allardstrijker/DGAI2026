@@ -1,3 +1,5 @@
+<!-- {"tags": "Prompts", "parent_tag": "index/2_basisvaardigheden/21_prompting", "order": 24} -->
+
 ![Onderzoek organiseren](foto32.webp)
 
 **Naam**

@@ -1,3 +1,5 @@
+<!-- {"tags": "Prompts", "parent_tag": "index/2_basisvaardigheden/21_prompting", "order": 16} -->
+
 ![Meerkeuzevragen ontwikkelen](foto15.webp)
 
 <span id="inhoud-meerkeuzevragen-ontwikkelen"></span>

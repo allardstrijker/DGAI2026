@@ -1,3 +1,5 @@
+<!-- {"tags": "Prompts", "parent_tag": "index/2_basisvaardigheden/21_prompting", "order": 8} -->
+
 ![Onderwijskundig ontwerper en docent](foto15.webp)
 
 **Naam**

@@ -1,3 +1,5 @@
+<!-- {"tags": "Prompts", "parent_tag": "index/2_basisvaardigheden/21_prompting", "order": 14} -->
+
 ![Toetsplan](foto36.webp)
 
 ### Naam {#h.x2208h7n0ocd_l}

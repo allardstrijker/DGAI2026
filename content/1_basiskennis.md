@@ -1,3 +1,5 @@
+<!-- {"tags": "Les", "parent_tag": "index", "order": 4} -->
+
 **Cursusdoel** De deelnemer kan basisprincipes en technologieën van AI herkennen en toepassen in praktische situaties.
 
 [Alle leerdoelen en referenties](?pagina=leerdoelen_en_referenties)

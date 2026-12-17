@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Digitale geletterdheid en AI</title>
-  <link rel="stylesheet" href="style.css?kolommen=1">
+  <link rel="stylesheet" href="style.css?groepen=2">
   <script defer src="vendor/marked.min.js"></script>
   <script defer src="vendor/purify.min.js"></script>
-  <script src="reader.js" defer></script>
+  <script src="reader.js?v=groepen2" defer></script>
 </head>
 <body>
   
@@ -26,13 +26,15 @@
   <div class="workspace as-layout" id="workspace">
     <aside id="site-menu">
       <nav class="panel site-menu" aria-label="Pagina’s van de site">
-        <h2>Pagina’s</h2>
+        <h2>Navigatie</h2>
         <div class="search" id="search-controls" hidden>
           <label for="site-search">Zoeken</label>
           <input id="site-search" type="search" autocomplete="off">
           <p id="search-status" role="status" hidden></p>
         </div>
-        <ul class="page-list"></ul>
+        <div id="filters" aria-label="Filter op type"></div>
+      </nav>
+      <nav id="groepen" aria-label="Cursusonderdelen">
       </nav>
     </aside>
     <main id="hoofdinhoud" tabindex="-1" aria-live="polite">Pagina laden…</main>

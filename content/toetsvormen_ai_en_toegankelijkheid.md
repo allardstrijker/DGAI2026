@@ -1,3 +1,5 @@
+<!-- {"tags": "Prompts", "parent_tag": "index/2_basisvaardigheden/21_prompting", "order": 18} -->
+
 ![Toetsvormen AI en toegankelijkheid](foto3.webp)
 
 ### Naam {#h.w6290h1w0oqi_l}

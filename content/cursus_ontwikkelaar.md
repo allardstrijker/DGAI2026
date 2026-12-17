@@ -1,3 +1,5 @@
+<!-- {"tags": "Prompts", "parent_tag": "index/2_basisvaardigheden/21_prompting", "order": 12} -->
+
 ![Cursus ontwikkelaar](foto26.webp)
 
 <span id="inhoud-online-cursus-ontwikkelaar"></span>

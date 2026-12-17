@@ -1,3 +1,5 @@
+<!-- {"tags": "Cursus", "parent_tag": "", "order": 1} -->
+
 ## Cursusomschrijving {#h.xomd4iu801v_l}
 
 Deze cursus biedt een praktijkgerichte kennismaking met kunstmatige intelligentie (AI) in het beroepsonderwijs. Studenten leren generatieve AI herkennen, gebruiken en kritisch analyseren binnen hun eigen vakgebied. Ook worden zij uitgedaagd om na te denken over de ethische, maatschappelijke en juridische gevolgen van AI, in lijn met de **Europese AI-verordening (AI Act)** (**Rijksoverheid, 2024**).

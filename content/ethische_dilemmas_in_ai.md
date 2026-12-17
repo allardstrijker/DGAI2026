@@ -1,3 +1,5 @@
+<!-- {"tags": "Les", "parent_tag": "index/4_ethiek", "order": 31} -->
+
 ## Lesdoel {#inhoud-lesdoel}
 
 **Lesdoel** De deelnemer kan ethische dilemma\'s rondom AI herkennen en erover reflecteren in praktijksituaties. De deelnemer is bekend met wettelijk verboden praktijken met AI in het onderwijs, zoals het verbod op emotierecognitie.

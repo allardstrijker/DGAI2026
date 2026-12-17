@@ -1,3 +1,5 @@
+<!-- {"tags": "Toetsing", "parent_tag": "index", "order": 40} -->
+
 [Alle leerdoelen en referenties](?pagina=leerdoelen_en_referenties)
 
 # Studentinstructie -- Portfolio-opdracht Digitale Geletterdheid en AI {#h.cil5tpc64h1w_l}

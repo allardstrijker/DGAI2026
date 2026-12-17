@@ -1,3 +1,5 @@
+<!-- {"tags": "Prompts", "parent_tag": "index/2_basisvaardigheden/21_prompting", "order": 26} -->
+
 ![Curriculumcombinatie AI doelen](foto36.webp)
 
 **Naam**

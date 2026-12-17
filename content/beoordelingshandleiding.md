@@ -1,3 +1,5 @@
+<!-- {"tags": "Toetsing", "parent_tag": "index/beoordelaarshandleiding", "order": 44} -->
+
 Je bent toetsdeskundige. Kies op basis van de onderwerpen en doelen een toetsvorm en vul de beoordelingshandleiding.  Gebruik hiervoor TLC 2023-12-19 Toetsvormen.pdf
 
 en TLC 2023-12-19 Format beoordelaarshandleiding.pdf

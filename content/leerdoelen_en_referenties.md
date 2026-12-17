@@ -1,3 +1,5 @@
+<!-- {"tags": "Cursus", "parent_tag": "index", "order": 2} -->
+
 -   # **Onderwerpen, onderdelen, cursusdoelen en lesdoelen DGAI 2026** {#h.31g37622msqb_l}
 
 Dit totaalvoorstel voor de revisie van DGAI 2026 is gebaseerd op de zeven oorspronkelijke onderwerpen, waarbij de cursusdoelen, lesdoelen en onderdelen zijn aangepast en uitgebreid om te voldoen aan de eisen van de EU AI Act (prioriteit), NPULS AI-GO, DigCompEdu en SLO Kerndoelen.

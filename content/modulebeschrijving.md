@@ -1,3 +1,5 @@
+<!-- {"tags": "Les", "parent_tag": "index/3_beroep", "order": 29} -->
+
 ## 3.3 Leren met AI {#h.iitruwg3zh3u_l}
 
 **Lesdoel** De deelnemer kan AI gebruiken om het eigen leerproces te ondersteunen en verbeteren. De deelnemer kan AI inzetten voor differentiatie, personalisatie en zelfgereguleerd leren.

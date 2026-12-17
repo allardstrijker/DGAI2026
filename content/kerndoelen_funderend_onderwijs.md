@@ -1,3 +1,5 @@
+<!-- {"tags": "Onderzoek", "parent_tag": "index/bronnen", "order": 49} -->
+
 ## **SLO-kerndoelen digitale geletterdheid (2025)** {#h.6kww3k38fj91_l}
 
 Deze cursus bouwt voort op de **definitieve conceptkerndoelen digitale geletterdheid**, vastgesteld door de SLO in 2025 voor het primair onderwijs en de onderbouw van het voortgezet onderwijs. De kerndoelen zijn opgebouwd rond drie domeinen:

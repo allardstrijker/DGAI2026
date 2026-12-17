@@ -1,3 +1,5 @@
+<!-- {"tags": "Les", "parent_tag": "index/2_basisvaardigheden", "order": 6} -->
+
 ![2.1 Prompting](foto2.webp)
 
 ## 2.1 Prompting {#inhoud-2-1-prompting}

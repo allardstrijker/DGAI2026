@@ -1,3 +1,5 @@
+<!-- {"tags": "Onderzoek", "parent_tag": "index", "order": 45} -->
+
 # Thema's en hun betekenis voor onderwijs en wetgeving {#h.kd3zh8lfwdz3_l}
 
 AI act, DigiComEdu en doorlopende leerlijn Primair onderwijs en Voortgezet onderwijs

@@ -1,3 +1,5 @@
+<!-- {"tags": "Onderzoek", "parent_tag": "index/bronnen", "order": 47} -->
+
 # **AI Act -- Kernbegrippen met toelichting** {#h.wzg8e4lh2nc5_l}
 
 ### **1. Risicocategorieën** {#h.vd2k47n0c5z6_l}
