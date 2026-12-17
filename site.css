@@ -151,3 +151,22 @@ main p:empty, main br + br { display: none; }
   main.QZ3zWd { padding-inline: 8px !important; }
   main section.LB7kq.yaqOZd { min-height: 100px !important; }
 }
+
+/* Interne inhoudsopgave en ankers onder de vaste menubalk. */
+main section.cursus-inhoud {
+  padding-block: 12px !important;
+  color: var(--tekst);
+}
+main .cursus-inhoud strong {
+  display: block;
+  margin-bottom: 4px;
+}
+main .cursus-inhoud a {
+  text-underline-offset: .15em;
+}
+main [id] {
+  scroll-margin-top: 72px;
+}
+main p[id^="doel-"] {
+  margin-bottom: .45rem !important;
+}
