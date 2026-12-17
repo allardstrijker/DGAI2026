@@ -1,0 +1,910 @@
+{
+  "repo": "DGAI2026",
+  "pages": [
+    {
+      "id": "index",
+      "label": "Homepage",
+      "title": "Digitale geletterdheid en AI in het HBO 2026",
+      "topics": [
+        {
+          "label": "Cursusomschrijving",
+          "href": "#h.xomd4iu801v_l"
+        },
+        {
+          "label": "Onderwerpen",
+          "href": "#h.6b0421e63990a385_150"
+        },
+        {
+          "label": "Bronnen",
+          "href": "#h.a7wehntfnbu_l"
+        },
+        {
+          "label": "Colofon",
+          "href": "#h.div2ywyh72p3_l"
+        }
+      ],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "leerdoelen_en_referenties",
+      "label": "Leerdoelen en referenties",
+      "title": "Leerdoelen en referenties",
+      "topics": [
+        {
+          "label": "1. Begrip van basisprincipes en technologieën van AI",
+          "href": "#h.u2bc0atfjo3h_l"
+        },
+        {
+          "label": "2. Ontwikkelen van digitale vaardigheden en AI",
+          "href": "#h.fljiy0erajxg_l"
+        },
+        {
+          "label": "3. Toepassen van generatieve AI in beroep",
+          "href": "#h.g196hx5tkwfk_l"
+        },
+        {
+          "label": "4. Begrip van ethiek, wetgeving en maatschappelijke impact van AI",
+          "href": "#h.5k3rh8x2qzq1_l"
+        },
+        {
+          "label": "5. Kritisch omgaan met AI",
+          "href": "#h.u7dmvh2llubt_l"
+        },
+        {
+          "label": "6. Innovatie met generatieve AI",
+          "href": "#h.oj3i4mypczzl_l"
+        },
+        {
+          "label": "7. Ontwikkelen en uitvoeren van visie en beleid",
+          "href": "#h.gsq6udci2ui8_l"
+        }
+      ],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "bronnen",
+      "label": "Bronnen",
+      "title": "Bronnen",
+      "topics": [
+        {
+          "label": "Thema’s en hun betekenis voor onderwijs en wetgeving",
+          "href": "#h.kd3zh8lfwdz3_l"
+        },
+        {
+          "label": "Doorlopende leerlijn: van primair onderwijs naar hbo",
+          "href": "#h.w604x52veswa_l"
+        },
+        {
+          "label": "Relatie met het DigCompEdu-raamwerk",
+          "href": "#h.3exuw5mf3yjg_l"
+        },
+        {
+          "label": "Relevantie van de AI Act",
+          "href": "#h.z92fpl544n66_l"
+        },
+        {
+          "label": "Bronnen",
+          "href": "#h.m2l6a3l1ozrv_l"
+        }
+      ],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "digcomedu",
+      "label": "DigComEdu",
+      "title": "DigComEdu",
+      "topics": [
+        {
+          "label": "Referentiekader voor digitale competenties voor docenten",
+          "href": "#h.8notigh2uz8_l"
+        },
+        {
+          "label": "Vaardigheidsniveaus",
+          "href": "#h.lakqazrid3xv_l"
+        },
+        {
+          "label": "Competentiedomeinen",
+          "href": "#h.ck5ixqqc213t_l"
+        },
+        {
+          "label": "Competenties",
+          "href": "#h.fxhp0iaf9cal_l"
+        }
+      ],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "ai_act",
+      "label": "AI Act",
+      "title": "AI Act",
+      "topics": [],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "ai_go",
+      "label": "AI-GO",
+      "title": "AI-GO",
+      "topics": [],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "kerndoelen_funderend_onderwijs",
+      "label": "Kerndoelen funderend onderwijs",
+      "title": "Kerndoelen funderend onderwijs",
+      "topics": [],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "beoordelaarshandleiding",
+      "label": "Beoordelaarshandleiding",
+      "title": "Beoordelaars handleiding",
+      "topics": [],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "beoordelingshandleiding_dgai01",
+      "label": "Beoordelingshandleiding DGAI01",
+      "title": "Beoordelingshandleiding",
+      "topics": [],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "beoordelingshandleiding",
+      "label": "Beoordelingshandleiding",
+      "title": "Beoordelingshandleiding",
+      "topics": [],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "duurzaamheid_in_ai",
+      "label": "Duurzaamheid in AI",
+      "title": "4.5 Duurzaamheid in AI",
+      "topics": [
+        {
+          "label": "Lesdoel",
+          "href": "#inhoud-lesdoel"
+        },
+        {
+          "label": "B. Inleiding – Duurzaamheid in AI",
+          "href": "#h.urtkunhyen9q_l"
+        },
+        {
+          "label": "C. Uitleg – Duurzaamheid in AI",
+          "href": "#h.ql5uk1unrkpu_l"
+        },
+        {
+          "label": "D. Opdracht – Duurzaamheid in AI",
+          "href": "#h.h90vaygz3bl0_l"
+        },
+        {
+          "label": "Rubric",
+          "href": "#h.87f2n3geomx6_l"
+        },
+        {
+          "label": "E. Toets – Duurzaamheid in AI",
+          "href": "#h.aom6ielgmk59_l"
+        }
+      ],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "ethische_dilemmas_in_ai",
+      "label": "Ethische dilemmas in AI",
+      "title": "4.1 Ethische dilemma’s en verboden praktijken",
+      "topics": [
+        {
+          "label": "Lesdoel",
+          "href": "#inhoud-lesdoel"
+        },
+        {
+          "label": "B. Inleiding – Ethische dilemma’s in AI",
+          "href": "#h.cihn3q6e7n09_l"
+        },
+        {
+          "label": "C. Uitleg – Ethische dilemma’s in AI",
+          "href": "#h.4438sh9228o8_l"
+        },
+        {
+          "label": "AI Act en ethische grenzen",
+          "href": "#h.4l0tkc8hmn6g_l"
+        },
+        {
+          "label": "D. Opdracht – Ethische dilemma’s in AI",
+          "href": "#h.xges2jugtxvn_l"
+        },
+        {
+          "label": "E. Toets",
+          "href": "#h.cz5tcu17her8_l"
+        }
+      ],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "leerdoelen",
+      "label": "Leerdoelen",
+      "title": "Onderwerpen, onderdelen en leerdoelen",
+      "topics": [
+        {
+          "label": "1. Begrip van basisprincipes en technologieën van AI",
+          "href": "#inhoud-1-begrip-van-basisprincipes-en-technologieen-van-ai"
+        },
+        {
+          "label": "2. Ontwikkelen van digitale vaardigheden en AI",
+          "href": "#inhoud-2-ontwikkelen-van-digitale-vaardigheden-en-ai"
+        },
+        {
+          "label": "3. Toepassen van generatieve AI in beroep",
+          "href": "#inhoud-3-toepassen-van-generatieve-ai-in-beroep"
+        },
+        {
+          "label": "4. Begrip van ethiek, wetgeving en maatschappelijke impact van AI",
+          "href": "#inhoud-4-begrip-van-ethiek-wetgeving-en-maatschappelijke-impact-van-ai"
+        },
+        {
+          "label": "5. Kritisch omgaan met AI",
+          "href": "#inhoud-5-kritisch-omgaan-met-ai"
+        },
+        {
+          "label": "6. Innovatie met generatieve AI",
+          "href": "#inhoud-6-innovatie-met-generatieve-ai"
+        },
+        {
+          "label": "7. Ontwikkelen en uitvoeren van visie en beleid",
+          "href": "#inhoud-7-ontwikkelen-en-uitvoeren-van-visie-en-beleid"
+        }
+      ],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "maatschappelijke_impact_van_ai",
+      "label": "Maatschappelijke impact van AI",
+      "title": "4.4 Ethiek, zelfreflectie en attituden",
+      "topics": [
+        {
+          "label": "Lesdoel",
+          "href": "#inhoud-lesdoel"
+        },
+        {
+          "label": "B. Inleiding – Maatschappelijke impact van AI",
+          "href": "#h.anjsh6ra4uwi_l"
+        },
+        {
+          "label": "C. Uitleg – Maatschappelijke impact van AI",
+          "href": "#h.jcr4yq8h3eth_l"
+        },
+        {
+          "label": "D. Opdracht – Maatschappelijke impact van AI",
+          "href": "#h.fhfo7te50lg1_l"
+        },
+        {
+          "label": "E. Toets – Maatschappelijke impact van AI",
+          "href": "#h.ewgczzshnppk_l"
+        }
+      ],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "modulebeschrijving",
+      "label": "Modulebeschrijving",
+      "title": "Lesmateriaal",
+      "topics": [
+        {
+          "label": "3.3 Leren met AI",
+          "href": "#h.iitruwg3zh3u_l"
+        },
+        {
+          "label": "Introductie",
+          "href": "#h.6gpswuhytezf"
+        },
+        {
+          "label": "Cursusmaterialen",
+          "href": "#h.ufp4h0fdlcvg"
+        },
+        {
+          "label": "Bronnen",
+          "href": "#h.zig6ktlaxebz"
+        },
+        {
+          "label": "Opdrachten",
+          "href": "#h.yf5jjnu38s4q"
+        }
+      ],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "onderwijsontwikkelaar",
+      "label": "Onderwijsontwikkelaar",
+      "title": "Onderwijsontwikkelaar",
+      "topics": [],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "studentinstructie",
+      "label": "Studentinstructie",
+      "title": "Studentinstructie",
+      "topics": [],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "toetsplan_casus",
+      "label": "Toetsplan casus",
+      "title": "Toetsplan",
+      "topics": [
+        {
+          "label": "Onderwerp, achtergrond en prestatie-indicatoren",
+          "href": "#h.6lpysgfwo2pp_l"
+        },
+        {
+          "label": "Toetsvorm en opdrachtomschrijving",
+          "href": "#h.jgc081xn8n6p_l"
+        },
+        {
+          "label": "Studentinstructie en toetsopdrachten",
+          "href": "#h.xvg5lb48crvw_l"
+        },
+        {
+          "label": "Toetsmatrijs en Toetsconstructie",
+          "href": "#h.gsd0kdvgdr5x_l"
+        },
+        {
+          "label": "Beoordelingsformulier en beoordelingsrubric",
+          "href": "#h.5jhf8kj2i6ew_l"
+        },
+        {
+          "label": "Holistische beoordelingsrubric",
+          "href": "#h.azccu8wvwhla_l"
+        },
+        {
+          "label": "Cesuur, normering en beoordelaarsprocedure",
+          "href": "#h.c6sxv2tun33r_l"
+        },
+        {
+          "label": "Borging van toetskwaliteit",
+          "href": "#h.g21ib6fwd8fa_l"
+        },
+        {
+          "label": "Toetsevaluatie en onderhoud",
+          "href": "#h.e7jyrzp128rj_l"
+        },
+        {
+          "label": "Verantwoording van de toets",
+          "href": "#h.b45ya14f4inl_l"
+        }
+      ],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "wetgeving_en_regelgeving_voor_ai",
+      "label": "Wetgeving en regelgeving voor AI",
+      "title": "4.2 Wetgeving en regelgeving voor AI",
+      "topics": [
+        {
+          "label": "Lesdoel",
+          "href": "#inhoud-lesdoel"
+        },
+        {
+          "label": "B. Inleiding – Wetgeving en regelgeving voor AI",
+          "href": "#h.hw9rjgv7d4kh_l"
+        },
+        {
+          "label": "C. Uitleg – Wetgeving en regelgeving voor AI",
+          "href": "#h.6r0ht65pcuu5_l"
+        },
+        {
+          "label": "D. Opdracht – Wetgeving en regelgeving voor AI",
+          "href": "#h.6sbs6g8vksy4_l"
+        },
+        {
+          "label": "E. Toets – Wetgeving en regelgeving voor AI",
+          "href": "#h.10rye7f0t45x_l"
+        }
+      ],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "1_basiskennis",
+      "label": "1 Basiskennis",
+      "title": "Basisprincipes",
+      "topics": [
+        {
+          "label": "1.1 Basiskennis generatieve AI",
+          "href": "#onderwerp-1-1"
+        },
+        {
+          "label": "1.2 Privacy en datagovernance",
+          "href": "#onderwerp-1-2"
+        },
+        {
+          "label": "Toets",
+          "href": "#toets"
+        }
+      ],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "2_basisvaardigheden",
+      "label": "2 Basisvaardigheden",
+      "title": "2 Basisvaardigheden",
+      "topics": [
+        {
+          "label": "2.1 Prompting",
+          "href": "#onderwerp-2-1"
+        },
+        {
+          "label": "2.2 Informatievaardigheden en transparantie",
+          "href": "#onderwerp-2-2"
+        },
+        {
+          "label": "Toets",
+          "href": "#toets"
+        }
+      ],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "21_prompting",
+      "label": "2.1 Prompting",
+      "title": "Prompting",
+      "topics": [
+        {
+          "label": "2.1 Prompting",
+          "href": "#inhoud-2-1-prompting"
+        },
+        {
+          "label": "Hoe schrijf ik een goede prompt",
+          "href": "#h.92owccmoriy6_l"
+        },
+        {
+          "label": "Hoe laat ik AI een Prompt generen",
+          "href": "#h.atlxpxsbggdr_l"
+        },
+        {
+          "label": "Voor docenten",
+          "href": "#h.pmlm2drkmpld_l"
+        },
+        {
+          "label": "Voor Ontwikkelaars",
+          "href": "#h.6falilygst4a_l"
+        },
+        {
+          "label": "Voor onderzoekers",
+          "href": "#h.uwro937pr7qt_l"
+        },
+        {
+          "label": "Voor studenten",
+          "href": "#h.is975i7jimb0_l"
+        },
+        {
+          "label": "Herbruikbaar Prompt-sjabloon",
+          "href": "#h.ixpmn714lupi_l"
+        },
+        {
+          "label": "Voorbeeld ingevuld prompt",
+          "href": "#h.482gu0egdlkp_l"
+        }
+      ],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "curriculumontwikkelaar_hbo",
+      "label": "Curriculumontwikkelaar HBO",
+      "title": "Curriculumontwikkelaar HBO",
+      "topics": [],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "onderwijskundig_ontwerper_en_docent",
+      "label": "Onderwijskundig ontwerper en docent",
+      "title": "Onderwijskundig ontwerper en docent",
+      "topics": [],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "leerdoelen_1",
+      "label": "Leerdoelen",
+      "title": "Leerdoelen",
+      "topics": [],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "opdrachten",
+      "label": "Opdrachten",
+      "title": "Opdrachten",
+      "topics": [
+        {
+          "label": "Opdracht ontwikkelen",
+          "href": "#inhoud-opdracht-ontwikkelen"
+        },
+        {
+          "label": "Opdracht maken",
+          "href": "#inhoud-opdracht-maken"
+        },
+        {
+          "label": "Beoordeel opdracht",
+          "href": "#inhoud-beoordeel-opdracht"
+        }
+      ],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "lesplanontwerper",
+      "label": "Lesplanontwerper",
+      "title": "Lesplan ontwikkelaar",
+      "topics": [],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "cursus_ontwikkelaar",
+      "label": "Cursus ontwikkelaar",
+      "title": "Cursus Ontwikkelaar",
+      "topics": [
+        {
+          "label": "Online cursus ontwikkelaar",
+          "href": "#inhoud-online-cursus-ontwikkelaar"
+        },
+        {
+          "label": "OnderwijsOntwikkelaar",
+          "href": "#inhoud-onderwijsontwikkelaar"
+        },
+        {
+          "label": "OnderwijsOntwikkelaar (3)",
+          "href": "#inhoud-onderwijsontwikkelaar-3"
+        }
+      ],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "toetsvormen",
+      "label": "Toetsvormen",
+      "title": "Toetsontwikkelaar",
+      "topics": [
+        {
+          "label": "Wat doet de GPT",
+          "href": "#h.5gfl5ndbt08c_l"
+        },
+        {
+          "label": "Naam van de GPT",
+          "href": "#h.6wu85h5vv5e1_l"
+        },
+        {
+          "label": "Beschrijving",
+          "href": "#h.7e5xpbfvigg_l"
+        },
+        {
+          "label": "Instructies / Prompt",
+          "href": "#h.vdf0tyc694g5_l"
+        },
+        {
+          "label": "Voorbeeld",
+          "href": "#h.ciiov0y3p30r_l"
+        },
+        {
+          "label": "Gespreksopeningen",
+          "href": "#h.2fmgp9auvk66_l"
+        },
+        {
+          "label": "Kennis",
+          "href": "#h.13d9ca850wsv_l"
+        },
+        {
+          "label": "Labels",
+          "href": "#h.2rd319ca7don_l"
+        }
+      ],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "toetsplan",
+      "label": "Toetsplan",
+      "title": "Basis Toetsplan",
+      "topics": [],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "toetsontwikkelaar",
+      "label": "Toetsontwikkelaar",
+      "title": "Toetsontwikkelaar",
+      "topics": [],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "meerkeuzevragen_ontwikkelen",
+      "label": "Meerkeuzevragen ontwikkelen",
+      "title": "Meerkeuzevragen ontwikkelen",
+      "topics": [
+        {
+          "label": "Meerkeuzevragen ontwikkelen",
+          "href": "#inhoud-meerkeuzevragen-ontwikkelen"
+        },
+        {
+          "label": "Entreetoets AI-ACT",
+          "href": "#inhoud-entreetoets-ai-act"
+        },
+        {
+          "label": "TestVision-export",
+          "href": "#inhoud-testvision-export"
+        },
+        {
+          "label": "Brightspace-export",
+          "href": "#inhoud-brightspace-export"
+        }
+      ],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "toetsen_oefenen",
+      "label": "Toetsen oefenen",
+      "title": "Toetsen oefenen",
+      "topics": [],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "toetsvormen_ai_en_toegankelijkheid",
+      "label": "Toetsvormen AI en toegankelijkheid",
+      "title": "Toetsvormen AI en toegankelijkheid",
+      "topics": [],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "ai_toets_check",
+      "label": "AI Toets check",
+      "title": "AI toets check",
+      "topics": [],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "simulaties",
+      "label": "Simulaties",
+      "title": "Simulaties",
+      "topics": [],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "wetenschappelijk_schrijfassistent",
+      "label": "Wetenschappelijk schrijfassistent",
+      "title": "Wetenschappelijk schrijfassistent",
+      "topics": [],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "data_analyse_onderzoeker",
+      "label": "Data analyse onderzoeker",
+      "title": "Data analyse onderzoeker",
+      "topics": [],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "onderzoeksgegevens_analyseren",
+      "label": "Onderzoeksgegevens analyseren",
+      "title": "Onderzoeksgegevens analyseren",
+      "topics": [],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "onderzoek_organiseren",
+      "label": "Onderzoek organiseren",
+      "title": "Onderzoek organiseren",
+      "topics": [],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "les_ontwikkelaar",
+      "label": "Les ontwikkelaar",
+      "title": "LrOntwikkelaar",
+      "topics": [
+        {
+          "label": "Online cursus ontwikkelaar",
+          "href": "#inhoud-online-cursus-ontwikkelaar"
+        },
+        {
+          "label": "OnderwijsOntwikkelaar",
+          "href": "#inhoud-onderwijsontwikkelaar"
+        },
+        {
+          "label": "OnderwijsOntwikkelaar (3)",
+          "href": "#inhoud-onderwijsontwikkelaar-3"
+        }
+      ],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "curriculumcombinatie_ai_doelen",
+      "label": "Curriculumcombinatie AI doelen",
+      "title": "Curriculum combineren met AI",
+      "topics": [],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "3_beroep",
+      "label": "3 Beroep",
+      "title": "AI in Beroep",
+      "topics": [
+        {
+          "label": "3.1 Invloed op beroep en onderwijs",
+          "href": "#onderwerp-3-1"
+        },
+        {
+          "label": "3.2 Toepassing van AI, governance en toezicht",
+          "href": "#onderwerp-3-2"
+        },
+        {
+          "label": "3.3 Leren met AI",
+          "href": "#onderwerp-3-3"
+        },
+        {
+          "label": "Toets",
+          "href": "#toets"
+        }
+      ],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "4_ethiek",
+      "label": "4 Ethiek",
+      "title": "Ethiek",
+      "topics": [
+        {
+          "label": "4.1 Ethische dilemma’s en verboden praktijken",
+          "href": "#onderwerp-4-1"
+        },
+        {
+          "label": "4.2 Wetgeving en regelgeving voor AI",
+          "href": "#onderwerp-4-2"
+        },
+        {
+          "label": "4.3 Governance en compliance",
+          "href": "#onderwerp-4-3"
+        },
+        {
+          "label": "4.4 Ethiek, zelfreflectie en attituden",
+          "href": "#onderwerp-4-4"
+        },
+        {
+          "label": "4.5 Duurzaamheid in AI",
+          "href": "#onderwerp-4-5"
+        },
+        {
+          "label": "Toets",
+          "href": "#toets"
+        }
+      ],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "5_kritisch_omgaan",
+      "label": "5 Kritisch omgaan",
+      "title": "Kritisch omgaan",
+      "topics": [
+        {
+          "label": "5.1 Analyseren van informatiebronnen",
+          "href": "#onderwerp-5-1"
+        },
+        {
+          "label": "5.2 Beoordelen van toepassingen van AI",
+          "href": "#onderwerp-5-2"
+        },
+        {
+          "label": "5.3 Kritisch bevragen van inhoud",
+          "href": "#onderwerp-5-3"
+        },
+        {
+          "label": "5.4 Ontwikkelen van bewustzijn over bias en manipulatie",
+          "href": "#onderwerp-5-4"
+        },
+        {
+          "label": "Toets",
+          "href": "#toets"
+        }
+      ],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "leeractiviteit_kritisch_denken_met_ai",
+      "label": "Leeractiviteit: kritisch denken met AI",
+      "title": "Leeractiviteit: kritisch denken met AI",
+      "topics": [
+        {
+          "label": "Leeractiviteit: kritisch denken met AI",
+          "href": "#h.oaqu248zcdaw_l"
+        },
+        {
+          "label": "Werkvorm",
+          "href": "#h.rgzsoxq5y454_l"
+        },
+        {
+          "label": "Opbouw van de les",
+          "href": "#h.ex2hgalc5q78_l"
+        },
+        {
+          "label": "Opdracht voor deelnemers",
+          "href": "#h.677jxuf1aqy5_l"
+        },
+        {
+          "label": "Beoordelingscriteria",
+          "href": "#h.inqbujvyjxbt_l"
+        },
+        {
+          "label": "Korte variant voor in een les",
+          "href": "#h.xzmffuoblx3b_l"
+        }
+      ],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "6_innovatie",
+      "label": "6 Innovatie",
+      "title": "Innovatie met generatieve AI",
+      "topics": [
+        {
+          "label": "6.1 Toekomstperspectief AI",
+          "href": "#onderwerp-6-1"
+        },
+        {
+          "label": "6.2 Creativiteit en AI",
+          "href": "#onderwerp-6-2"
+        },
+        {
+          "label": "Toets",
+          "href": "#toets"
+        }
+      ],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "7_beleid",
+      "label": "7 Beleid",
+      "title": "Ontwikkelen en uitvoeren van visie en beleid",
+      "topics": [
+        {
+          "label": "7.1 Beleid en regelgeving",
+          "href": "#onderwerp-7-1"
+        },
+        {
+          "label": "7.2 Toetsing en onderwijs",
+          "href": "#onderwerp-7-2"
+        },
+        {
+          "label": "7.3 Professionele ontwikkeling en reflectie",
+          "href": "#onderwerp-7-3"
+        },
+        {
+          "label": "Toets",
+          "href": "#toets"
+        }
+      ],
+      "icon": "foto16.webp"
+    },
+    {
+      "id": "visie_ai_op_hoger_beroeps_onderwijs",
+      "label": "Visie AI op Hoger Beroeps Onderwijs",
+      "title": "Visie AI op Hoger Beroeps Onderwijs",
+      "topics": [
+        {
+          "label": "Visie op AI in het Hoger Beroepsonderwijs",
+          "href": "#h.h1v44bk3udlb_l"
+        },
+        {
+          "label": "Waarom deze visie?",
+          "href": "#h.93z9haeol0jq_l"
+        },
+        {
+          "label": "Onze centrale visie",
+          "href": "#h.q6jqvy4gguyo_l"
+        },
+        {
+          "label": "Zes speerpunten voor beleid en praktijk",
+          "href": "#h.mebuk7r0sqo1_l"
+        },
+        {
+          "label": "Een lerende en wendbare aanpak",
+          "href": "#h.mwsgs2e767gh_l"
+        },
+        {
+          "label": "Tot slot",
+          "href": "#h.d3e7djqxnapc_l"
+        }
+      ],
+      "icon": "foto16.webp"
+    }
+  ]
+}
