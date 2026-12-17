@@ -4,8 +4,6 @@
 
 [Alle leerdoelen en referenties](?pagina=leerdoelen_en_referenties)
 
-\
-
 # 4. Begrip van ethiek, wetgeving en maatschappelijke impact van AI {#onderwerp-4}
 
 AI-technologie verandert onze samenleving razendsnel. Van slimme chatbots tot algoritmes die sollicitanten beoordelen -- kunstmatige intelligentie speelt een steeds grotere rol in ons dagelijks werk en leven. Maar met die vooruitgang komen ook vragen: is het eerlijk, veilig en verantwoord? In dit hoofdstuk leer je hoe je ethische, juridische en maatschappelijke aspecten van AI kunt herkennen en hoe je er in de praktijk mee omgaat.
@@ -31,22 +29,15 @@ Een ethisch dilemma is een situatie waarin twee of meer waarden of plichten met 
 In de context van AI komen ethische dilemma's vaak voort uit:
 
 -   **Gebrek aan transparantie:** Waarom neemt een AI-systeem een bepaalde beslissing?
-
 -   **Bevooroordeelde data:** AI leert van data die mogelijk ongelijkheid bevat.
-
 -   **Verantwoordelijkheid:** Wie is aansprakelijk als een AI-systeem schade veroorzaakt?
-
 -   **Privacy:** Hoe ga je om met persoonlijke gegevens?
-
--   **Autonomie:** Mogen mensen nog eigen keuzes maken, of stuurt AI ze ongemerkt?\
-    \
+-   **Autonomie:** Mogen mensen nog eigen keuzes maken, of stuurt AI ze ongemerkt?
 
 ### **Voorbeelden van ethische dilemma's** {#h.a2a60errkdwr_l}
 
 1.  **Selectie op basis van algoritmes:** Een AI-systeem selecteert automatisch kandidaten voor een vacature. Het systeem blijkt vooral mannelijke kandidaten door te laten. Is het algoritme eerlijk?
-
 2.  **Gezichtsherkenning op school:** Een school wil AI gebruiken om aanwezigheid te registreren via gezichtsherkenning. Dit bespaart tijd, maar is het verantwoord ten opzichte van de privacy van studenten?
-
 3.  **AI in de zorg:** Een AI-systeem adviseert welke patiënten als eerste behandeld moeten worden. Wat als het systeem vooroordelen bevat over bepaalde groepen patiënten?
 
 ### **Praktische benadering voor deelnemers** {#h.upvn5fgt3dx4_l}
@@ -54,26 +45,21 @@ In de context van AI komen ethische dilemma's vaak voort uit:
 Ethisch handelen betekent dat je situaties waarin AI wordt gebruikt kritisch leert bekijken. Daarbij stel je vragen als:
 
 -   Welke waarden zijn in het geding?
-
 -   Wie zijn de betrokkenen en wie wordt (on)terecht benadeeld?
-
 -   Hoe kun je als professional zorgen dat technologie rechtvaardig wordt toegepast?
 
 Gebruik hierbij modellen zoals de 'moreel beraad-methode' of de 'waardenafweging', waarin je stap voor stap onderzoekt welke belangen en waarden botsen, en hoe je tot een verantwoorde keuze komt.
 
 ## **Praktijkvoorbeeld** {#h.s6088s67bjg2_l}
 
-**Casus: Sollicitatie-algoritme** Een HR-afdeling gebruikt AI om cv's te filteren. Na enkele maanden blijkt dat het systeem vooral mannelijke kandidaten aanbeveelt. De data waarop het systeem getraind is, bevatte historisch meer mannelijke kandidaten.\
+**Casus: Sollicitatie-algoritme** Een HR-afdeling gebruikt AI om cv's te filteren. Na enkele maanden blijkt dat het systeem vooral mannelijke kandidaten aanbeveelt. De data waarop het systeem getraind is, bevatte historisch meer mannelijke kandidaten.  
 **Ethische vraag:** Moet het bedrijf het systeem blijven gebruiken, aanpassen of vervangen? Wat zijn de gevolgen voor gelijke kansen?
 
 ## **Bronnen** {#h.1zyx7lp76ouo_l}
 
 -   Floridi, L., & Cowls, J. (2019). A unified framework of five principles for AI in society. Harvard Data Science Review.
-
 -   Rijksoverheid (2024). Gids AI-verordening -- AI ACT Europa. <https://www.ondernemersplein.nl/AIA>
-
 -   <https://ethicsinaction.ieee.org/>
-
 -   <https://algoritmeregister.nl/>
 
 ### Verboden toepassing herkennen {#verboden-toepassing-herkennen}
@@ -103,18 +89,15 @@ De AI-verordening is een Europese wet die regels stelt voor het ontwikkelen, aan
 De regels zijn gebaseerd op het risiconiveau van het AI-systeem:
 
 -   **Verboden AI:** Onaanvaardbare risico's, zoals manipulatie of social scoring. Deze zijn verboden.
-
 -   **Hoog-risico AI:** Toepassingen met risico's voor veiligheid, gezondheid of grondrechten (zoals AI in onderwijs, zorg, rechtspraak of personeelsselectie). Hier gelden strenge eisen.
-
 -   **Overige AI:** Weinig risico's. Er gelden vooral transparantie-eisen.
-
 -   **Generatieve AI en chatbots:** Moeten altijd transparant zijn over hun aard.
 
 ### **Rollen en verantwoordelijkheden** {#h.rsm82ikk1fyj_l}
 
 De wet maakt onderscheid tussen:
 
--   **Aanbieders:** Organisaties die AI ontwikkelen en op de markt brengen. Zij moeten zorgen voor documentatie, risicobeheer, data governance en menselijk toezicht.\
+-   **Aanbieders:** Organisaties die AI ontwikkelen en op de markt brengen. Zij moeten zorgen voor documentatie, risicobeheer, data governance en menselijk toezicht.  
     **Gebruiksverantwoordelijken:** Organisaties die AI toepassen binnen hun werkproces. Zij moeten AI correct gebruiken, personeel informeren, incidenten melden en risico's monitoren.
 
 Als je als organisatie het AI-systeem aanpast of onder je eigen naam op de markt brengt, word je zelf aanbieder.
@@ -124,28 +107,22 @@ Als je als organisatie het AI-systeem aanpast of onder je eigen naam op de markt
 Voor hoog-risico AI gelden o.a. de volgende verplichtingen:
 
 -   Risicobeheersysteem opzetten.
-
 -   Duidelijke documentatie en logboeken bijhouden.
-
 -   Transparantie over hoe het systeem werkt.
-
 -   Toezicht door mensen organiseren.
-
 -   Beoordeling van effecten op mensenrechten bij overheidsgebruik.
 
 Voor generatieve AI moet je aangeven dat de output door AI is gemaakt -- bijvoorbeeld via een watermerk of expliciete vermelding.
 
 ## **Praktijkvoorbeeld** {#h.hdzzxvd69eix_l}
 
-**Casus: AI bij leerlingbegeleiding** Een mbo-instelling wil een AI-systeem inzetten dat op basis van leerresultaten voorspelt welke studenten extra begeleiding nodig hebben. Omdat dit invloed heeft op toegang tot onderwijs en keuzes over begeleiding, valt dit systeem onder hoog-risico AI.\
+**Casus: AI bij leerlingbegeleiding** Een mbo-instelling wil een AI-systeem inzetten dat op basis van leerresultaten voorspelt welke studenten extra begeleiding nodig hebben. Omdat dit invloed heeft op toegang tot onderwijs en keuzes over begeleiding, valt dit systeem onder hoog-risico AI.  
 **Juridische vraag:** Wat moet de instelling doen om aan de wet te voldoen?
 
 ## **Bronnen** {#h.xcnhcr65gfgu_l}
 
 -   Europese Commissie. (2024). AI-verordening (AI Act). <https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:32024R1689>
-
 -   Rijksoverheid. (2024). Gids AI-verordening -- AI ACT Europa. <https://www.ondernemersplein.nl/AIA>
-
 -   NEN. (2024). AI en normering. <https://www.nen.nl/ict/digitale-ehtiek-en-veiligheid/ai>
 
 ### Inclusie en discriminatie toetsen {#inclusie-en-discriminatie-toetsen}
@@ -181,11 +158,8 @@ AI verandert de manier waarop we werken, communiceren en organiseren. De impact 
 AI is steeds vaker aanwezig in alledaagse toepassingen: van navigatie en gezondheidszorg tot onderwijs, personeelsselectie en financiële dienstverlening. Dat biedt kansen, maar roept ook zorgen op:
 
 -   **Arbeidsmarkt:** Sommige banen verdwijnen, andere veranderen of ontstaan. Vaardigheden als kritisch denken, samenwerken en omgaan met technologie worden belangrijker.
-
 -   **Toegang en ongelijkheid:** Niet iedereen heeft gelijke toegang tot AI. Er kunnen verschillen ontstaan in wie profiteert van technologie en wie achterblijft.
-
 -   **Informatievoorziening en manipulatie:** AI kan helpen informatie te filteren, maar ook nepnieuws verspreiden of mensen manipuleren via algoritmen.
-
 -   **Mensenrechten en discriminatie:** AI-systemen kunnen onbedoeld ongelijk behandelen, bijvoorbeeld door vooroordelen in data.
 
 ### **AI in het eigen werkveld** {#h.h73ri3f1lllj_l}
@@ -193,9 +167,7 @@ AI is steeds vaker aanwezig in alledaagse toepassingen: van navigatie en gezondh
 Afhankelijk van de sector waarin je werkt of studeert, zijn er specifieke voorbeelden van AI-impact:
 
 -   **Onderwijs:** AI kan helpen met gepersonaliseerd leren, maar ook leiden tot standaardisering en verlies van menselijk contact.
-
 -   **Zorg:** AI ondersteunt bij diagnoses en behandelingen, maar roept vragen op over privacy en menselijke controle.
-
 -   **Juridisch en sociaal domein:** AI kan efficiëntie verhogen, maar kan ook leiden tot afstand tussen overheid en burger of ongelijke behandeling.
 
 Door de maatschappelijke impact te herkennen, kun je als professional beter anticiperen op de kansen en risico's van AI. Zo draag je bij aan een inclusieve en rechtvaardige toepassing van technologie.
@@ -203,24 +175,19 @@ Door de maatschappelijke impact te herkennen, kun je als professional beter anti
 ### **Wat kun je doen als professional?** {#h.r3wz7gwfx73o_l}
 
 -   Blijf kritisch: welke waarden staan op het spel?
-
 -   Stimuleer transparantie: laat mensen weten wanneer AI wordt gebruikt.
-
 -   Betrek anderen: werk samen met collega's en belanghebbenden bij het implementeren van AI.
-
 -   Denk mee over beleid: geef input over hoe AI op een verantwoorde manier ingezet kan worden.
 
 ## **Praktijkvoorbeeld** {#h.lo2vclc6m9a3_l}
 
-**Casus: AI bij klantcontact in de zorgverzekeringen** Een zorgverzekeraar gebruikt AI om klantvragen automatisch te beantwoorden. Dit bespaart kosten, maar sommige klanten voelen zich niet gehoord en stappen over naar een andere verzekeraar.\
+**Casus: AI bij klantcontact in de zorgverzekeringen** Een zorgverzekeraar gebruikt AI om klantvragen automatisch te beantwoorden. Dit bespaart kosten, maar sommige klanten voelen zich niet gehoord en stappen over naar een andere verzekeraar.  
 **Maatschappelijke vraag:** Hoe zorg je dat AI efficiëntie oplevert, zonder het menselijke contact en vertrouwen te verliezen?
 
 ## **Bronnen** {#h.gvblyy9nc3ot_l}
 
 -   Wetenschappelijke Raad voor het Regeringsbeleid (WRR). (2021). Opgave AI: de nieuwe systeemtechnologie. <https://www.wrr.nl/>
-
 -   AlgorithmWatch. (2023). Automating Society Report. https://automatingsociety.algorithmwatch.org
-
 -   UNESCO. (2021). Recommendation on the Ethics of Artificial Intelligence. <https://unesdoc.unesco.org/>
 
 ### Reflecteren op je eigen handelen {#reflecteren-op-je-eigen-handelen}

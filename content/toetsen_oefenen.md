@@ -25,13 +25,6 @@ Ga zo door tot een nieuwe materiaal wordt toegevoegd. Alle interacties en vragen
 **Gespreksopeningen**
 
 -   Kun je een meerkeuzevraag maken over deze pagina?
-
 -   Stel me een ja/nee-vraag op basis van deze pagina.
-
 -   Genereer een vraag van de laatst geüploade pagina.
-
 -   Help me deze pagina te begrijpen met een quizvraag.
-
-\
-\
-\

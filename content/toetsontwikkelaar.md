@@ -35,9 +35,7 @@ Onderwerpen: Screenen bij trauma / overbelasting , Onderzoek / toegevoegde teste
 **Gespreksopeningen**
 
 -   Maak een meerkeuze toets
-
 -   Maak een casustoets
-
 -   Maak een toets met open vragen
 
 ![Toetsontwikkelaar](foto32.webp)

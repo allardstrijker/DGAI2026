@@ -19,9 +19,7 @@ Stel na het geven van de doelen de vraag of het online of op locatie moet, daarn
 Elke les bestaat uit :
 
 -   een deel zelfstandig of online voorbereiding: 30 minuten, 
-
 -   een deel fysieke bijeenkomst : 120 minuten en 
-
 -   een deel zelfstandig of online verwerking: 30 minuten. 
 
 Elk deel bestaat uit een werkvorm.  
@@ -31,7 +29,6 @@ Maak een lesplan waarin de lesdoelen, onderdelen de bijbehorende werkvormen en f
 **Gespreksopeningen**
 
 -   Maak een lessenserie
-
 -   Geef een voorbeeld van en les
 
 ![Lesplanontwerper](foto1.webp)
@@ -63,5 +60,4 @@ Geef de lessenserie weer in een tabel met de koppen: Week, Leerdoelen, voorberei
 **Gespreksopeningen**
 
 -   Maak een lessenserie
-
 -   Geef een voorbeeld van en les

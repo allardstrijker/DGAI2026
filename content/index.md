@@ -59,13 +59,9 @@ Door zeven samenhangende thema's biedt deze cursus houvast voor het ontwikkelen 
 De cursus en toetsopdracht zijn gebaseerd op actuele bronnen rondom digitale geletterdheid, AI en wetgeving. Hieronder vind je de belangrijkste uitgangspunten:
 
 -   European Commission. (2017). DigCompEdu: The Digital Competence Framework for Educators. https://joint-research-centre.ec.europa.eu/digcompedu_en
-
 -   European Commission. (2024). Artificial Intelligence Act. <https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:32024R1689>
-
 -   Npuls. (2025). AI-GO! Een Raamwerk voor AI-Geletterdheid in het Onderwijs. Geraadpleegd op 29 september 2025, van <https://npuls.nl/_assets/330fa09a-3446-4437-9045-b4ee45140929/AI%20GO.%20Raamwerk%20AI-geletterdheid%20in%20het%20onderwijs.pdf>
-
 -   Rijksoverheid. (2024). Gids AI-verordening - AI ACT Europa. <https://www.ondernemersplein.nl/AIA>
-
 -   SLO. (2025). Definitieve conceptkerndoelen digitale geletterdheid. Geraadpleegd op 29 september 2025, van <https://www.actualisatiekerndoelen.nl/digitalegeletterdheid>
 
 ## Colofon {#h.div2ywyh72p3_l}
@@ -73,11 +69,6 @@ De cursus en toetsopdracht zijn gebaseerd op actuele bronnen rondom digitale gel
 Deze website is ontworpen en ontwikkeld door Allard Strijker. Zie voor meer informatie:
 
 -   [www.allardstrijker.nl](http://www.allardstrijker.nl) 
-
 -   [GPTaDay.allardstrijker.nl](http://gptaday.allardstrijker.nl)
-
 -   [21ev.allardstrijker.nl](http://21ev.allardstrijker.nl)
-
 -   [blog.allardstrijker.nl](http://blog.allardstrijker.nl)
-
-\

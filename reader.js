@@ -38,7 +38,7 @@ async function start(){
   const turn=(target,rel,label)=>target?`<a class="button" rel="${rel}" href="${href(target.id)}" title="${esc(target.label)}">${label}</a>`:`<span class="button" aria-disabled="true">${label}</span>`;
   const arrows=`<nav class="page-turn" aria-label="Vorige en volgende pagina">${turn(pages[i-1],'prev','Vorige')}${turn(pages[i+1],'next','Volgende')}</nav>`;
   const md=await read('content/'+encodeURIComponent(id)+'.md');
-  const body=DOMPurify.sanitize(marked.parse(stripTags(md)),{USE_PROFILES:{html:true}});
+  const body=DOMPurify.sanitize(marked.parse(stripTags(md).replace(/^[ \t]*(?:-[ \t]+)?\\[ \t]*\r?$/gm,'').replace(/\\[ \t]*(?=\r?\n[ \t]*\r?\n|$)/g,'')),{USE_PROFILES:{html:true}});
   main.innerHTML=`<div class="panel page-title">${edit(page)}<h1>${esc(page.title)}</h1></div>${arrows}<nav class="panel topics" hidden><h2>Op deze pagina</h2><ul></ul></nav><article class="panel content">${body}</article>${arrows}`;
   const trail=parents(page).map(p=>link(p)).join(' › ');
   main.querySelector('.page-title').insertAdjacentHTML('beforebegin',

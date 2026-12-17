@@ -11,21 +11,13 @@
 ## Hoe schrijf ik een goede prompt {#h.92owccmoriy6_l}
 
 1.  Rol of perspectief
-
 2.  Taak of opdracht
-
 3.  Inhoudelijke context
-
 4.  Doel of publiek
-
 5.  Vorm en stijl
-
 6.  Beperkingen of vereisten
-
 7.  Voorbeelden of format (optioneel maar krachtig) - Voeg voorbeelden toe
-
 8.  Bonus: Instructie voor herhaling of verbetering
-
 9.  Voorbeeld van een volledige goede prompt:
 
 \"Je bent een onderwijskundig expert gespecialiseerd in het ontwerpen van toetsdossiers voor hbo-opleidingen. Ontwikkel een voorbeeld van een leeruitkomst voor het vak \'AI in de Zorg\' op niveau 5 van het NLQF. De leeruitkomst moet beginnen met een gedragswerkwoord en betrekking hebben op ethiek en AI-toepassingen in de zorg. De leeruitkomst is bedoeld voor curriculumontwerpers. Gebruik maximaal 40 woorden en houd je aan de principes van constructive alignment.\"
@@ -146,7 +138,7 @@ Docent duits 
 
 **4. Doel of publiek** \"De output is bedoeld voor \... (wie gaat het lezen of gebruiken? Wat moeten ze ermee kunnen?)\"
 
-**5. Vorm, structuur en stijl** \"Lever de output aan als \... (bijv. lijst, e-mail, essay, tabel, script, HTML-code, infographic-beschrijving, etc.)\"\
+**5. Vorm, structuur en stijl** \"Lever de output aan als \... (bijv. lijst, e-mail, essay, tabel, script, HTML-code, infographic-beschrijving, etc.)\"  
 \"Gebruik een \... toon (formeel, wervend, helder, eenvoudig, etc.), en wees maximaal \... woorden/lang.\"
 
 **6. Beperkingen of vereisten** \"Gebruik wel/geen \... (bijv. jargon, voorbeelden, vaktermen, specifieke bronnen, tijdsperiode, etc.)\"
@@ -157,13 +149,11 @@ Docent duits 
 
 ## **Voorbeeld ingevuld prompt** {#h.482gu0egdlkp_l}
 
-**1.** Je bent een toetsdeskundige in het hbo.\
-**2.** Je taak is om een leeruitkomst te formuleren.\
-**3.** De context is een nieuwe module 'AI en Ethiek in de Zorg' op niveau 5 van het NLQF. Studenten moeten ethische dilemma's herkennen en beargumenteren welke AI-toepassingen wenselijk zijn in de zorgpraktijk.\
-**4.** De output is bedoeld voor curriculumontwerpers die de leeruitkomsten willen opnemen in het toetsdossier.\
-**5.** Lever de output aan als één leeruitkomst, in maximaal 40 woorden, in heldere, objectieve taal.\
-**6.** Gebruik geen jargon. De leeruitkomst moet beginnen met een gedragswerkwoord (zoals analyseren, beargumenteren, beoordelen).\
-**7.** Volg dit format: "\[Student\] kan ... \[gedrag\] ... \[context/toepassing\]."\
+**1.** Je bent een toetsdeskundige in het hbo.  
+**2.** Je taak is om een leeruitkomst te formuleren.  
+**3.** De context is een nieuwe module 'AI en Ethiek in de Zorg' op niveau 5 van het NLQF. Studenten moeten ethische dilemma's herkennen en beargumenteren welke AI-toepassingen wenselijk zijn in de zorgpraktijk.  
+**4.** De output is bedoeld voor curriculumontwerpers die de leeruitkomsten willen opnemen in het toetsdossier.  
+**5.** Lever de output aan als één leeruitkomst, in maximaal 40 woorden, in heldere, objectieve taal.  
+**6.** Gebruik geen jargon. De leeruitkomst moet beginnen met een gedragswerkwoord (zoals analyseren, beargumenteren, beoordelen).  
+**7.** Volg dit format: "\[Student\] kan ... \[gedrag\] ... \[context/toepassing\]."  
 **8.** Geef drie varianten om uit te kiezen.
-
-\

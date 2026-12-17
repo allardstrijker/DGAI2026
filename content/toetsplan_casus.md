@@ -51,31 +51,18 @@ Deze centrale prestatie vormt het uitgangspunt voor de inrichting van de toets, 
 De onderwijseenheid is gebaseerd op zeven prestatie-indicatoren. Deze prestatie-indicatoren zijn rechtstreeks overgenomen uit de leerdoelen van de cursus en vormen het beoordelingskader voor de toets.
 
 1.  Begrip van basisprincipes en technologieën van AI
-
     1.  De deelnemer kan basisprincipes en technologieën van AI herkennen en toepassen in praktische situaties.
-
 2.  Ontwikkelen van digitale vaardigheden en AI
-
     1.  De deelnemer kan relevante digitale vaardigheden inzetten om effectief met AI-systemen te werken.
-
 3.  Toepassen van generatieve AI in beroep
-
     1.  De deelnemer kan generatieve AI op een passende manier gebruiken binnen zijn of haar beroep.
-
 4.  Begrip van ethiek, wetgeving en maatschappelijke impact van AI
-
     1.  De deelnemer kan ethische, juridische en maatschappelijke aspecten van AI herkennen en hiernaar handelen.
-
 5.  Kritisch omgaan met AI
-
     1.  De deelnemer kan uitvoer van AI kritisch analyseren en beoordelen op betrouwbaarheid en toepasbaarheid.
-
 6.  Innovatie met generatieve AI
-
     1.  De deelnemer kan generatieve AI creatief inzetten voor innovatieve ideeën of oplossingen.
-
 7.  Ontwikkelen en uitvoeren van visie en beleid
-
     1.  De deelnemer kan bijdragen aan het opstellen en uitvoeren van visie of beleid rond AI in de organisatie.
 
 ## Relatie tussen de prestatie-indicatoren en de toets {#h.gcpax96011yv_l}
@@ -190,8 +177,6 @@ De betrouwbaarheid van de toets wordt bevorderd door het gebruik van een gestand
 
 De validiteit van de toets wordt ondersteund doordat alle prestatie-indicatoren van de onderwijseenheid terugkomen binnen de opdrachten. Studenten worden beoordeeld op geïntegreerd professioneel handelen en niet op losse kennisfragmenten. Daardoor sluit de toets aan bij de leerdoelen van de cursus en bij het beoogde competentieniveau van een beginnend HBO-professional.
 
-\
-
 # Studentinstructie en toetsopdrachten {#h.xvg5lb48crvw_l}
 
 ## Inleiding {#h.gczkna3zjxel_l}
@@ -219,15 +204,10 @@ Aan het begin van de toets ontvang je een casusbeschrijving.
 De casus bevat:
 
 -   een beschrijving van een organisatie;
-
 -   een beschrijving van een AI-toepassing;
-
 -   relevante achtergrondinformatie;
-
 -   belangen van betrokken stakeholders;
-
 -   voorbeelden van AI-uitvoer;
-
 -   dilemma\'s en besluitvormingsvraagstukken.
 
 De informatie in de casus kan bewust onvolledig zijn. In de beroepspraktijk beschikken professionals immers ook niet altijd over alle gewenste informatie. Indien je aannames doet, moet je deze expliciet benoemen.
@@ -239,15 +219,10 @@ Analyseer de toepassing van artificiële intelligentie binnen de beschreven bero
 Ga daarbij in op:
 
 -   het doel van de AI-toepassing;
-
 -   de verwachte bijdrage aan de organisatie;
-
 -   mogelijke voordelen van de toepassing;
-
 -   beperkingen van de technologie;
-
 -   de invloed van data op de kwaliteit van de uitkomsten;
-
 -   factoren die de betrouwbaarheid van de resultaten kunnen beïnvloeden.
 
 Betrek in je analyse relevante kennis over de werking van generatieve AI.
@@ -259,13 +234,9 @@ De analyse moet laten zien dat je begrijpt hoe AI-systemen functioneren en welke
 Bij deze opdracht wordt gekeken naar:
 
 -   inzicht in de werking van AI;
-
 -   begrip van datakwaliteit;
-
 -   begrip van bias;
-
 -   toepassing binnen een beroepscontext;
-
 -   samenhang in de analyse.
 
 ## Opdracht: Kritische beoordeling van AI-uitvoer {#h.h873lztqq7vd_l}
@@ -277,15 +248,10 @@ Beoordeel de kwaliteit van deze uitvoer en onderbouw je oordeel.
 Ga daarbij in op:
 
 -   betrouwbaarheid;
-
 -   juistheid;
-
 -   volledigheid;
-
 -   bruikbaarheid;
-
 -   mogelijke vooroordelen;
-
 -   mogelijke fouten of onjuistheden.
 
 Geef aan welke risico\'s kunnen ontstaan wanneer de organisatie deze uitvoer zonder verdere controle gebruikt.
@@ -297,13 +263,9 @@ Je wordt niet beoordeeld op het vinden van één juist antwoord, maar op de kwal
 Bij deze opdracht wordt gekeken naar:
 
 -   kritisch denken;
-
 -   vermogen om AI-uitvoer te evalueren;
-
 -   herkennen van risico\'s;
-
 -   herkennen van bias;
-
 -   kwaliteit van de onderbouwing.
 
 ## Opdracht: Juridische en ethische afweging {#h.6x2fuavh0hgx_l}
@@ -313,15 +275,10 @@ Analyseer de juridische, ethische en maatschappelijke aspecten van de beschreven
 Ga daarbij in op:
 
 -   privacy;
-
 -   gegevensverwerking;
-
 -   transparantie;
-
 -   verantwoordelijkheid;
-
 -   mogelijke gevolgen voor betrokkenen;
-
 -   maatschappelijke effecten van de toepassing.
 
 Beschrijf welke risico\'s kunnen ontstaan en welke maatregelen genomen kunnen worden om deze risico\'s te beperken.
@@ -333,13 +290,9 @@ De nadruk ligt op de afweging die je maakt en niet op het benoemen van zoveel mo
 Bij deze opdracht wordt gekeken naar:
 
 -   juridisch redeneren;
-
 -   ethisch redeneren;
-
 -   maatschappelijk bewustzijn;
-
 -   belangenafweging;
-
 -   kwaliteit van argumentatie.
 
 ## Opdracht: Professionele besluitvorming {#h.ys9nvmkn69mw_l}
@@ -351,13 +304,9 @@ Onderbouw je standpunt door belangen, risico\'s en kansen tegen elkaar af te weg
 Ga daarbij in op:
 
 -   argumenten voor invoering of voortzetting;
-
 -   argumenten tegen invoering of voortzetting;
-
 -   belangen van verschillende stakeholders;
-
 -   voorwaarden voor verantwoord gebruik;
-
 -   noodzakelijke beheersmaatregelen.
 
 Maak zichtbaar hoe je tot je afweging bent gekomen.
@@ -367,11 +316,8 @@ Maak zichtbaar hoe je tot je afweging bent gekomen.
 Bij deze opdracht wordt gekeken naar:
 
 -   professionele oordeelsvorming;
-
 -   kwaliteit van afwegingen;
-
 -   stakeholderanalyse;
-
 -   consistentie van de redenering.
 
 ## Opdracht: Professioneel advies {#h.c66mcc9lxlx3_l}
@@ -383,15 +329,10 @@ Dit advies vormt het sluitstuk van de toets.
 In het advies:
 
 -   formuleer je een duidelijk standpunt;
-
 -   vat je de belangrijkste bevindingen samen;
-
 -   benoem je kansen en risico\'s;
-
 -   formuleer je aanbevelingen;
-
 -   beschrijf je voorwaarden voor verantwoord gebruik;
-
 -   geef je aan welke vervolgstappen wenselijk zijn.
 
 Het advies moet uitvoerbaar zijn binnen de beschreven organisatie en logisch voortvloeien uit de eerdere analyses.
@@ -401,13 +342,9 @@ Het advies moet uitvoerbaar zijn binnen de beschreven organisatie en logisch voo
 Bij deze opdracht wordt gekeken naar:
 
 -   kwaliteit van het advies;
-
 -   samenhang met eerdere analyses;
-
 -   uitvoerbaarheid;
-
 -   onderbouwing;
-
 -   professionele overtuigingskracht.
 
 ## Toegestane hulpmiddelen {#h.5kw9wy5vjw2u_l}
@@ -417,11 +354,8 @@ De opleiding bepaalt vooraf of gebruik van AI tijdens de toets is toegestaan.
 Wanneer AI-gebruik is toegestaan:
 
 -   blijft de student volledig verantwoordelijk voor de inhoud van de antwoorden;
-
 -   moet AI-gebruik transparant zijn;
-
 -   kunnen prompts en interacties worden geregistreerd;
-
 -   wordt de kwaliteit van de analyse beoordeeld en niet de kwaliteit van de gegenereerde tekst.
 
 Wanneer AI-gebruik niet is toegestaan, mogen geen externe AI-systemen worden gebruikt.
@@ -448,8 +382,6 @@ De student maakt beargumenteerde keuzes, betrekt verschillende belangen in de af
 
 De student laat hiermee zien artificiële intelligentie verantwoord en professioneel te kunnen analyseren, beoordelen en toepassen binnen een authentieke beroepscontext.
 
-\
-
 # Toetsmatrijs en Toetsconstructie {#h.gsd0kdvgdr5x_l}
 
 ## Uitgangspunten {#h.x1dyr272a4ba_l}
@@ -473,13 +405,9 @@ Alle toetsopdrachten dragen bij aan het zichtbaar maken van deze prestatie.
 De toets bestaat uit vijf samenhangende opdrachten:
 
 -   Analyse van de situatie
-
 -   Kritische beoordeling van AI-uitvoer
-
 -   Juridische en ethische afweging
-
 -   Professionele besluitvorming
-
 -   Professioneel advies
 
 De opdrachten zijn niet bedoeld als afzonderlijke deeltoetsen maar vormen samen één geïntegreerde beoordelingsopdracht.
@@ -553,15 +481,10 @@ De toets richt zich voornamelijk op de hogere niveaus van Bloom.
 Van studenten wordt verwacht dat zij:
 
 -   informatie analyseren;
-
 -   uitspraken beoordelen;
-
 -   belangen afwegen;
-
 -   argumenten evalueren;
-
 -   aanbevelingen formuleren;
-
 -   professionele besluiten onderbouwen.
 
 Het reproduceren van feiten of definities vormt geen zelfstandig toetsdoel.
@@ -573,11 +496,8 @@ Hierdoor sluit de toets beter aan bij het niveau van het hoger beroepsonderwijs 
 Binnen Miller\'s Pyramid worden vier niveaus onderscheiden:
 
 -   Knows
-
 -   Knows How
-
 -   Shows How
-
 -   Does
 
 De toets richt zich primair op het niveau Shows How.
@@ -593,8 +513,6 @@ De toets is zo ontworpen dat alle zeven prestatie-indicatoren aantoonbaar binnen
 Hierdoor ontstaat een evenwichtige dekking van de onderwijseenheid en wordt voorkomen dat bepaalde leerdoelen structureel ondervertegenwoordigd zijn in de beoordeling.
 
 De integrale opzet zorgt ervoor dat studenten niet afzonderlijke kennisfragmenten reproduceren, maar laten zien hoe zij de verschillende onderdelen van AI-geletterdheid combineren binnen één samenhangende beroepssituatie.
-
-\
 
 # Beoordelingsformulier en beoordelingsrubric {#h.5jhf8kj2i6ew_l}
 
@@ -613,17 +531,11 @@ De beoordeling sluit aan bij het uitgangspunt dat professioneel handelen bestaat
 Bij de beoordeling wordt vastgesteld in welke mate de student laat zien dat hij of zij:
 
 -   basisprincipes en technologieën van AI kan herkennen en toepassen in praktische situaties;
-
 -   relevante digitale vaardigheden kan inzetten om effectief met AI-systemen te werken;
-
 -   generatieve AI op een passende manier kan gebruiken binnen het eigen vakgebied;
-
 -   ethische, juridische en maatschappelijke aspecten van AI kan herkennen en ernaar kan handelen;
-
 -   AI-uitvoer kritisch kan analyseren en beoordelen op betrouwbaarheid en toepasbaarheid;
-
 -   generatieve AI creatief kan inzetten voor innovatieve ideeën of oplossingen;
-
 -   kan bijdragen aan het opstellen en uitvoeren van visie of beleid rond AI in de organisatie.
 
 De prestatie-indicatoren worden daarbij niet afzonderlijk beoordeeld, maar vormen gezamenlijk het beoordelingskader voor de centrale prestatie.
@@ -698,8 +610,6 @@ Beoordelaars beoordelen het product als geheel en beoordelen niet afzonderlijke 
 
 Bij twijfel wordt gekeken naar de mate waarin de student de zeven prestatie-indicatoren geïntegreerd toepast binnen de casus. Juist die integratie vormt de kern van de centrale prestatie en daarmee van de beoordeling.
 
-\
-
 # Holistische beoordelingsrubric {#h.azccu8wvwhla_l}
 
 ## Centrale beoordelingsvraag {#h.4rqdqox95mv1_l}
@@ -711,23 +621,14 @@ In welke mate toont de student aan een AI-toepassing binnen een beroepscontext t
 Kies dit niveau wanneer één of meer van de volgende kenmerken zichtbaar zijn:
 
 -   de analyse blijft voornamelijk beschrijvend;
-
 -   belangrijke aspecten van de casus worden gemist;
-
 -   de werking van AI wordt onjuist of beperkt betrokken in de analyse;
-
 -   AI-uitvoer wordt grotendeels geaccepteerd zonder kritische beoordeling;
-
 -   risico\'s rondom betrouwbaarheid, bias, privacy of transparantie worden onvoldoende herkend;
-
 -   juridische en ethische aspecten worden oppervlakkig behandeld of onjuist toegepast;
-
 -   belangen van stakeholders worden beperkt of niet meegewogen;
-
 -   innovatie, beleid of organisatorische consequenties blijven buiten beschouwing;
-
 -   conclusies volgen niet logisch uit de analyse;
-
 -   het advies is onvoldoende onderbouwd of onvoldoende uitvoerbaar.
 
 ### Typische indruk {#h.mrgirqwxiem_l}
@@ -739,27 +640,16 @@ De student laat zien over enige kennis van AI te beschikken, maar toont nog onvo
 Kies dit niveau wanneer het merendeel van de volgende kenmerken zichtbaar is:
 
 -   de student analyseert de casus systematisch;
-
 -   relevante technische, juridische, ethische en organisatorische aspecten worden betrokken;
-
 -   de student laat zien basisprincipes van AI te begrijpen en toe te passen;
-
 -   AI-uitvoer wordt kritisch beoordeeld op betrouwbaarheid, bruikbaarheid en risico\'s;
-
 -   privacy, datakwaliteit, bias en transparantie worden herkend en meegenomen in de beoordeling;
-
 -   relevante wet- en regelgeving wordt correct toegepast;
-
 -   verschillende belangen worden zichtbaar gewogen;
-
 -   kansen en beperkingen van AI worden benoemd;
-
 -   mogelijke innovatieve toepassingen worden herkend;
-
 -   aanbevelingen voor verantwoord gebruik van AI worden geformuleerd;
-
 -   het advies sluit logisch aan op de analyse;
-
 -   het advies is uitvoerbaar binnen de beschreven context.
 
 ### Typische indruk {#h.mjwtexstxykt_l}
@@ -779,25 +669,15 @@ De student functioneert op het niveau van een beginnende professional die AI ver
 Kies dit niveau wanneer de volgende kenmerken duidelijk zichtbaar zijn:
 
 -   de analyse is diepgaand en integraal;
-
 -   technische, juridische, ethische, organisatorische en maatschappelijke aspecten worden expliciet met elkaar verbonden;
-
 -   de student maakt onderliggende aannames zichtbaar;
-
 -   de student herkent complexe risico\'s en mogelijke neveneffecten;
-
 -   verschillende belangen worden overtuigend tegen elkaar afgewogen;
-
 -   kansen en risico\'s worden in samenhang besproken;
-
 -   innovatie wordt gekoppeld aan strategische organisatiedoelen;
-
 -   aanbevelingen zijn toekomstgericht;
-
 -   beleidsmatige en organisatorische consequenties worden expliciet benoemd;
-
 -   het advies is direct toepasbaar in de beroepspraktijk;
-
 -   het professionele oordeel is zichtbaar in de argumentatie.
 
 ### Typische indruk {#h.vu3hp0fblf1h_l}
@@ -817,16 +697,11 @@ Wanneer twijfel bestaat tussen twee niveaus, beantwoord dan eerst de vraag:
 Zou ik dit advies met beperkte aanpassingen durven voorleggen aan een leidinggevende of opdrachtgever binnen de beschreven beroepscontext?
 
 -   Nee → Onder niveau.
-
 -   Gedeeltelijk → Op niveau (6).
-
 -   Ja, overtuigend → Op niveau (7-8).
-
 -   Ja, direct bruikbaar als professioneel advies → Boven niveau (9-10).
 
 Deze kalibratievraag blijkt in de praktijk vaak betrouwbaarder dan het afvinken van afzonderlijke kenmerken, omdat de toets is ontworpen als een integrale beroepsprestatie op het niveau Shows How.
-
-\
 
 # Cesuur, normering en beoordelaarsprocedure {#h.c6sxv2tun33r_l}
 
@@ -845,9 +720,7 @@ De holistische rubric vormt het primaire beoordelingsinstrument.
 De beoordelaar bepaalt eerst of de uitwerking zich bevindt:
 
 -   onder niveau;
-
 -   op niveau;
-
 -   boven niveau.
 
 Pas daarna wordt binnen het betreffende niveau een definitief cijfer vastgesteld.
@@ -861,13 +734,9 @@ Een student behaalt een voldoende wanneer de uitwerking voldoet aan de beschrijv
 Dit betekent dat de student:
 
 -   de beroepssituatie systematisch analyseert;
-
 -   relevante technische, juridische, ethische en organisatorische aspecten betrekt;
-
 -   AI-uitvoer kritisch beoordeelt;
-
 -   verschillende belangen zichtbaar afweegt;
-
 -   tot een uitvoerbaar en onderbouwd advies komt.
 
 Wanneer één of meer van deze essentiële onderdelen ontbreken, kan geen voldoende worden toegekend.
@@ -883,15 +752,10 @@ De analyse is onvoldoende ontwikkeld, bevat ernstige tekortkomingen of laat onvo
 Indicaties zijn onder andere:
 
 -   belangrijke aspecten van de casus worden gemist;
-
 -   AI-uitvoer wordt onvoldoende kritisch beoordeeld;
-
 -   juridische of ethische aspecten ontbreken grotendeels;
-
 -   belangenafwegingen blijven uit;
-
 -   conclusies zijn onvoldoende onderbouwd;
-
 -   advies is niet of nauwelijks bruikbaar.
 
 ### Cijfer 6 {#h.63kap7s173q9_l}
@@ -935,11 +799,8 @@ Compensatie kent grenzen.
 Een student kan niet slagen wanneer één van de volgende onderdelen vrijwel geheel ontbreekt:
 
 -   analyse van de casus;
-
 -   kritische beoordeling van AI-uitvoer;
-
 -   juridische en ethische afweging;
-
 -   professioneel advies.
 
 Deze onderdelen vormen gezamenlijk de kern van de centrale prestatie.
@@ -951,9 +812,7 @@ Iedere beoordelaar leest eerst de volledige uitwerking voordat een voorlopig oor
 Vervolgens bepaalt de beoordelaar:
 
 -   of de uitwerking onder niveau, op niveau of boven niveau is;
-
 -   welke kenmerken uit de rubric zichtbaar zijn;
-
 -   welk cijfer binnen het betreffende niveau passend is.
 
 Pas daarna wordt het beoordelingsformulier ingevuld.
@@ -965,11 +824,8 @@ Voorafgaand aan de beoordeling vindt een kalibratiesessie plaats.
 Tijdens deze sessie:
 
 -   bespreken beoordelaars de rubric;
-
 -   beoordelen beoordelaars voorbeelduitwerkingen;
-
 -   vergelijken beoordelaars hun argumentatie;
-
 -   maken beoordelaars afspraken over de interpretatie van de rubric.
 
 Bij grensgevallen worden beoordelingen besproken om de consistentie tussen beoordelaars te vergroten.
@@ -981,9 +837,7 @@ Binnen deze toets bestaat niet één juist antwoord.
 Studenten mogen verschillende conclusies trekken, bijvoorbeeld:
 
 -   invoering van AI aanbevelen;
-
 -   invoering van AI afraden;
-
 -   invoering onder voorwaarden adviseren.
 
 Deze conclusies kunnen allemaal leiden tot hetzelfde beoordelingsniveau.
@@ -991,11 +845,8 @@ Deze conclusies kunnen allemaal leiden tot hetzelfde beoordelingsniveau.
 De beoordeling richt zich uitsluitend op:
 
 -   de kwaliteit van de analyse;
-
 -   de kwaliteit van de afweging;
-
 -   de kwaliteit van de argumentatie;
-
 -   de uitvoerbaarheid van het advies.
 
 Niet het standpunt zelf, maar de onderbouwing ervan bepaalt het oordeel.
@@ -1005,18 +856,12 @@ Niet het standpunt zelf, maar de onderbouwing ervan bepaalt het oordeel.
 De beoordelaar legt per student vast:
 
 -   het toegekende cijfer;
-
 -   het gekozen rubricniveau;
-
 -   sterke punten van de uitwerking;
-
 -   aandachtspunten of verbeterpunten;
-
 -   een korte motivering van het eindoordeel.
 
 Hierdoor ontstaat een transparante en navolgbare beoordeling die bruikbaar is voor studenten, collega-beoordelaars, toetscommissie en examencommissie.
-
-\
 
 # Borging van toetskwaliteit {#h.g21ib6fwd8fa_l}
 
@@ -1045,17 +890,11 @@ De betrouwbaarheid van de toets heeft betrekking op de mate waarin verschillende
 De betrouwbaarheid wordt ondersteund door:
 
 -   een vaste casusstructuur;
-
 -   vaste toetsopdrachten;
-
 -   een uniforme studentinstructie;
-
 -   een holistische beoordelingsrubric;
-
 -   voorafgaande kalibratie van beoordelaars;
-
 -   vastlegging van beoordelingsargumenten;
-
 -   bespreking van grensgevallen.
 
 De beoordeling is gebaseerd op één centrale prestatie. Hierdoor wordt voorkomen dat beoordelaars verschillende normen hanteren voor afzonderlijke onderdelen van de toets.
@@ -1069,15 +908,10 @@ Voor studenten moet vooraf duidelijk zijn wat van hen wordt verwacht en hoe de b
 De volgende documenten zijn vooraf beschikbaar:
 
 -   leerdoelen;
-
 -   prestatie-indicatoren;
-
 -   studentinstructie;
-
 -   beoordelingsrubric;
-
 -   informatie over toegestane hulpmiddelen;
-
 -   informatie over AI-gebruik tijdens de toets.
 
 Hierdoor weten studenten op welke prestatie zij worden beoordeeld en welke criteria worden gehanteerd bij het vaststellen van het eindresultaat.
@@ -1101,15 +935,10 @@ Traditionele kennisvragen en thuisopdrachten zijn steeds minder geschikt om vast
 De toets richt zich op:
 
 -   analyseren van complexe situaties;
-
 -   beoordelen van AI-uitvoer;
-
 -   herkennen van bias en risico\'s;
-
 -   afwegen van belangen;
-
 -   juridisch en ethisch redeneren;
-
 -   formuleren van professioneel advies.
 
 Hierdoor wordt de student beoordeeld op activiteiten die niet eenvoudig kunnen worden overgenomen door een AI-systeem.
@@ -1123,15 +952,10 @@ De verantwoordelijkheid voor de kwaliteit van de toets ligt bij de modulecoördi
 Zij dragen zorg voor:
 
 -   actualisatie van casussen;
-
 -   actualisatie van wet- en regelgeving;
-
 -   actualisatie van voorbeelden van AI-toepassingen;
-
 -   actualisatie van beoordelingsdocumenten;
-
 -   evaluatie van toetsresultaten;
-
 -   implementatie van verbetermaatregelen.
 
 Wijzigingen worden vastgelegd in de toetsdocumentatie zodat zichtbaar blijft welke aanpassingen zijn doorgevoerd en welke argumenten daaraan ten grondslag liggen.
@@ -1143,17 +967,11 @@ Na iedere afname wordt de toets geëvalueerd.
 Bij deze evaluatie worden minimaal de volgende gegevens betrokken:
 
 -   slagingspercentage;
-
 -   cijferverdeling;
-
 -   analyses van opvallende resultaten;
-
 -   ervaringen van studenten;
-
 -   ervaringen van beoordelaars;
-
 -   signalen vanuit de toetscommissie;
-
 -   signalen vanuit de examencommissie.
 
 De evaluatie richt zich op de vraag of de toets nog steeds aansluit bij de leerdoelen, het beoogde niveau en actuele ontwikkelingen rondom artificiële intelligentie.
@@ -1180,8 +998,6 @@ Vastleggen van verbetermaatregelen en voorbereiden van de volgende toetscyclus.
 
 Op deze wijze blijft de toets aansluiten bij ontwikkelingen binnen het hoger beroepsonderwijs, de beroepspraktijk en de voortdurende ontwikkelingen rondom artificiële intelligentie.
 
-\
-
 # Toetsevaluatie en onderhoud {#h.e7jyrzp128rj_l}
 
 ## Doel van de evaluatie {#h.mu1lwc3xit5v_l}
@@ -1197,21 +1013,13 @@ Na iedere afname wordt studenten gevraagd hun ervaringen met de toets te evaluer
 Daarbij worden ten minste de volgende onderwerpen onderzocht:
 
 -   duidelijkheid van de toetsopdrachten;
-
 -   duidelijkheid van de casus;
-
 -   aansluiting tussen onderwijs en toets;
-
 -   ervaren moeilijkheidsgraad;
-
 -   ervaren relevantie voor de beroepspraktijk;
-
 -   duidelijkheid van de beoordeling;
-
 -   duidelijkheid van de verwachtingen voorafgaand aan de toets;
-
 -   ervaren werkbelasting;
-
 -   ervaringen met het gebruik van AI binnen de toets.
 
 Bij de evaluatie wordt specifiek aandacht besteed aan de vraag of studenten voldoende gelegenheid hebben gehad om de vereiste kennis en vaardigheden tijdens de onderwijseenheid te ontwikkelen.
@@ -1223,17 +1031,11 @@ Na iedere toetsafname evalueren beoordelaars gezamenlijk de afname en beoordelin
 Hierbij wordt onderzocht:
 
 -   in welke mate de rubric houvast bood;
-
 -   of beoordelaars vergelijkbare beoordelingen hebben gegeven;
-
 -   welke onderdelen van de casus sterk of minder sterk functioneerden;
-
 -   welke antwoorden moeilijk te beoordelen waren;
-
 -   welke onderdelen mogelijk voor meerdere interpretaties vatbaar waren;
-
 -   of de prestatie-indicatoren voldoende zichtbaar waren in de toetsproducten;
-
 -   of aanpassingen aan de rubric of beoordelaarsinstructie noodzakelijk zijn.
 
 Bij substantiële verschillen tussen beoordelaars wordt onderzocht welke factoren daarvoor verantwoordelijk zijn.
@@ -1245,17 +1047,11 @@ Na iedere afname worden de resultaten van de toets geanalyseerd.
 De analyse richt zich onder andere op:
 
 -   slagingspercentage;
-
 -   gemiddelde cijfer;
-
 -   spreiding van cijfers;
-
 -   verhouding tussen onvoldoende, voldoende en uitstekende prestaties;
-
 -   verschillen tussen groepen of cohorten;
-
 -   opvallende patronen in studentantwoorden;
-
 -   veelvoorkomende beoordelaarsopmerkingen.
 
 De analyse wordt gebruikt om vast te stellen of de toets het beoogde niveau onderscheidend meet en voldoende differentiatie mogelijk maakt tussen studenten.
@@ -1267,17 +1063,11 @@ Hoewel de beoordeling holistisch plaatsvindt, wordt tijdens de evaluatie explici
 Hierbij wordt nagegaan in hoeverre studenten:
 
 -   basisprincipes en technologieën van AI herkennen en toepassen;
-
 -   relevante digitale vaardigheden inzetten;
-
 -   generatieve AI toepassen binnen een beroepscontext;
-
 -   ethische, juridische en maatschappelijke aspecten herkennen en toepassen;
-
 -   kritisch omgaan met AI-uitvoer;
-
 -   innovatie met AI herkennen en benutten;
-
 -   bijdragen aan visie- en beleidsvorming rond AI.
 
 Wanneer blijkt dat één of meer prestatie-indicatoren onvoldoende zichtbaar zijn binnen de casus of opdrachten, wordt de toets aangepast.
@@ -1289,13 +1079,9 @@ Omdat ontwikkelingen rondom artificiële intelligentie snel gaan, worden de casu
 Tijdens deze actualisatie wordt onderzocht:
 
 -   of de beschreven AI-toepassingen nog actueel zijn;
-
 -   of juridische ontwikkelingen aanpassing vereisen;
-
 -   of nieuwe risico\'s of kansen rond AI moeten worden opgenomen;
-
 -   of de casussen voldoende aansluiten bij de beroepspraktijk;
-
 -   of de complexiteit nog past bij het niveau van de doelgroep.
 
 Indien nodig worden casussen vervangen of geactualiseerd.
@@ -1307,13 +1093,9 @@ Wet- en regelgeving rondom artificiële intelligentie ontwikkelt zich voortduren
 Daarom wordt jaarlijks gecontroleerd of verwijzingen naar wet- en regelgeving nog actueel zijn. Daarbij wordt specifiek gekeken naar:
 
 -   ontwikkelingen rond de AI Act;
-
 -   ontwikkelingen rond privacyregelgeving;
-
 -   ontwikkelingen rond gegevensverwerking;
-
 -   ontwikkelingen rond transparantieverplichtingen;
-
 -   sectorspecifieke richtlijnen.
 
 Wanneer wijzigingen gevolgen hebben voor de leerdoelen of beoordeling worden deze verwerkt in het toetsdossier.
@@ -1325,13 +1107,9 @@ Een vast onderdeel van de toetsanalyse is de beoordeling van de AI-bestendigheid
 Hierbij wordt onderzocht:
 
 -   of AI-systemen de toets eenvoudig kunnen oplossen zonder inhoudelijk begrip;
-
 -   of de opdrachten voldoende beroep doen op professionele oordeelsvorming;
-
 -   of studenten aantoonbaar eigen afwegingen moeten maken;
-
 -   of de casus voldoende contextspecifiek is;
-
 -   of de beoordeling gevoelig is voor door AI gegenereerde standaardantwoorden.
 
 Wanneer blijkt dat generatieve AI de toets onevenredig beïnvloedt, worden opdrachten of beoordelingscriteria aangepast.
@@ -1343,17 +1121,11 @@ Op basis van de evaluaties worden verbetermaatregelen vastgesteld.
 Mogelijke verbetermaatregelen zijn:
 
 -   aanpassen van casussen;
-
 -   aanpassen van opdrachtformuleringen;
-
 -   verduidelijken van studentinstructies;
-
 -   aanpassen van de rubric;
-
 -   aanscherpen van beoordelaarsafspraken;
-
 -   actualiseren van voorbeelden;
-
 -   herziening van de normering.
 
 Alle verbetermaatregelen worden schriftelijk vastgelegd.
@@ -1365,17 +1137,11 @@ Van iedere evaluatie wordt een verslag opgesteld.
 Hierin worden minimaal opgenomen:
 
 -   belangrijkste bevindingen;
-
 -   analyse van de resultaten;
-
 -   signalen van studenten;
-
 -   signalen van beoordelaars;
-
 -   voorgestelde verbetermaatregelen;
-
 -   verantwoordelijke personen;
-
 -   planning van uitvoering.
 
 Hierdoor ontstaat een navolgbare kwaliteitscyclus waarmee de toets structureel kan worden verbeterd.
@@ -1383,8 +1149,6 @@ Hierdoor ontstaat een navolgbare kwaliteitscyclus waarmee de toets structureel k
 ## Conclusie {#h.muwy5pg1ccvw_l}
 
 De evaluatie en het onderhoud van de toets zijn gericht op het duurzaam waarborgen van de kwaliteit van de beoordeling. Door systematisch te evalueren, resultaten te analyseren, casussen te actualiseren en rekening te houden met ontwikkelingen rondom artificiële intelligentie blijft de toets aansluiten bij de leerdoelen, de beroepspraktijk en de kwaliteitsstandaarden van het hoger beroepsonderwijs.
-
-\
 
 # Verantwoording van de toets {#h.b45ya14f4inl_l}
 
@@ -1399,17 +1163,11 @@ De toets is ontworpen vanuit de gedachte dat AI-geletterdheid geen afzonderlijk 
 De onderwijseenheid is opgebouwd rondom zeven prestatie-indicatoren:
 
 -   Begrip van basisprincipes en technologieën van AI
-
 -   Ontwikkelen van digitale vaardigheden en AI
-
 -   Toepassen van generatieve AI in beroep
-
 -   Begrip van ethiek, wetgeving en maatschappelijke impact van AI
-
 -   Kritisch omgaan met AI
-
 -   Innovatie met generatieve AI
-
 -   Ontwikkelen en uitvoeren van visie en beleid
 
 Deze prestatie-indicatoren vormen gezamenlijk een breed beeld van AI-geletterdheid zoals die van een beginnende HBO-professional mag worden verwacht.
@@ -1427,17 +1185,11 @@ Deze prestatie is gekozen omdat zij alle prestatie-indicatoren in samenhang zich
 Wanneer een student een beroepssituatie analyseert en hierover een professioneel advies formuleert, moet hij of zij:
 
 -   begrijpen hoe AI werkt;
-
 -   AI-uitvoer kunnen beoordelen;
-
 -   informatie kritisch kunnen verwerken;
-
 -   juridische en ethische aspecten herkennen;
-
 -   belangen van stakeholders afwegen;
-
 -   kansen voor innovatie herkennen;
-
 -   aanbevelingen kunnen formuleren voor beleid en implementatie.
 
 De centrale prestatie sluit daardoor rechtstreeks aan bij het profiel van een beginnende HBO-professional.
@@ -1451,13 +1203,9 @@ Deze keuze is gemaakt omdat een casustoets het best aansluit bij de aard van de 
 Een casustoets biedt verschillende voordelen:
 
 -   de beroepscontext staat centraal;
-
 -   meerdere leerdoelen kunnen tegelijkertijd worden beoordeeld;
-
 -   professionele besluitvorming wordt zichtbaar;
-
 -   de kwaliteit van afwegingen kan worden beoordeeld;
-
 -   studenten worden uitgedaagd om kennis toe te passen in plaats van te reproduceren.
 
 De gekozen toetsvorm sluit daarmee goed aan bij de kenmerken van het hoger beroepsonderwijs.
@@ -1483,13 +1231,9 @@ Gekozen is voor een holistische beoordeling omdat de centrale prestatie bestaat 
 Bij de beoordeling wordt daarom gekeken naar:
 
 -   de kwaliteit van de analyse;
-
 -   de kwaliteit van de afweging;
-
 -   de kwaliteit van de argumentatie;
-
 -   de kwaliteit van het advies;
-
 -   de onderlinge samenhang van deze onderdelen.
 
 Een student kan bijvoorbeeld beschikken over veel kennis van wetgeving, maar alsnog onvoldoende presteren wanneer die kennis niet wordt toegepast binnen een professionele afweging. De holistische beoordeling maakt het mogelijk dergelijke verschillen zichtbaar te maken.
@@ -1513,11 +1257,8 @@ Gedurende de cursus werken studenten aan kennis, vaardigheden en attitude rondom
 Hierdoor ontstaat een logische opbouw:
 
 -   eerst leren studenten AI begrijpen;
-
 -   vervolgens leren zij AI gebruiken;
-
 -   daarna leren zij AI beoordelen;
-
 -   ten slotte leren zij AI verantwoord toepassen binnen organisaties.
 
 De toets sluit daarmee aan op zowel de inhoud als de opbouw van de onderwijseenheid.
@@ -1529,5 +1270,3 @@ De gekozen toetsvorm, beoordelingsprocedure en normering sluiten aan bij de leer
 Door de combinatie van een authentieke casus, geïntegreerde opdrachten en een holistische beoordeling wordt zichtbaar in hoeverre studenten in staat zijn artificiële intelligentie verantwoord, kritisch en professioneel toe te passen binnen een beroepscontext.
 
 De toets vormt daarmee een valide, betrouwbare en toekomstbestendige afsluiting van de onderwijseenheid Digitale Geletterdheid en AI.
-
-\

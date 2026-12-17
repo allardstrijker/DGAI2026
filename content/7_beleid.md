@@ -21,52 +21,34 @@ De belangrijkste wet voor AI in Europa is de **AI-verordening (AI Act)**. Deze w
 De AI-verordening verdeelt AI-systemen in risicocategorieën:
 
 -   Verboden praktijken zijn bijvoorbeeld bepaalde vormen van sociale scoring en het afleiden van emoties in onderwijsinstellingen, behoudens de specifieke wettelijke uitzonderingen.
-
 -   **Hoog-risico AI** -- bijv. systemen voor leerlingbeoordeling, sollicitaties of kredietverlening.
-
 -   **Beperkt of laag risico** -- bijv. chatbots of contentgeneratie, waarvoor transparantie nodig is.
-
-\
 
 Elk type systeem brengt andere verplichtingen met zich mee. Zo moet je voor hoog-risico systemen o.a. zorgen voor:
 
 -   Risicomanagement
-
 -   Duidelijke documentatie
-
 -   Menselijk toezicht
-
 -   Controleer of registratie in de EU-databank van toepassing is op de organisatie en de inzet.
 
 Zie voor een samenvatting van alle verplichtingen ook de [AI-verordening gids van de Rijksoverheid, 2024](https://www.ondernemersplein.nl/aia)​.
-
-\
 
 ### **Wat betekent dit in de praktijk?** {#h.stl0ovy3nipd_l}
 
 **Concreet moet je als medewerker of beleidsmaker:**
 
 -   Kunnen herkennen of een AI-systeem onder de AI-verordening valt.
-
 -   Inschatten of het systeem verboden of hoog-risico is.
-
 -   De juiste stappen zetten: bijv. menselijk toezicht regelen of de aanbieder aanspreken op verplichtingen.
-
 -   Samenwerken met IT, juristen en management voor naleving.
-
 -   In het onderwijs: nagaan of AI-systemen (zoals online proctoring of adaptieve leerplatforms) hoog-risico zijn.
 
 Voorbeeld: een school gebruikt een systeem dat leerlingprestaties automatisch analyseert en groeivoorspellingen doet. Volgens de AI-verordening is dit een hoog-risico toepassing. Dat betekent: je moet transparant zijn naar de leerling, menselijk toezicht waarborgen en de werking van het systeem kunnen uitleggen.
 
-\
-
 ### **Bronnen** {#h.2v7ny17fgu8o_l}
 
 -   Rijksoverheid. (z.d.). Kunstmatige intelligentie (AI). Geraadpleegd op 30 juni 2025, van <https://www.rijksoverheid.nl/onderwerpen/digitalisering/kunstmatige-intelligentie> 
-
 -   Europese Commissie. (2024). Verordening (EU) 2024/1689 betreffende kunstmatige intelligentie (AI-verordening). Geraadpleegd op 30 juni 2025, van <https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:32024R1689>
-
-\
 
 ## 7.2 Toetsing en onderwijs {#onderwerp-7-2}
 
@@ -79,64 +61,44 @@ AI wordt steeds vaker gebruikt in het onderwijs: van automatisch nakijken tot ad
 AI kan docenten en onderwijsinstellingen ondersteunen bij:
 
 -   Automatische feedback geven op teksten of opdrachten.
-
 -   Aanpassen van leerstof aan het niveau van de student (adaptief leren).
-
 -   Analyseren van leerdata om achterstanden of talent te signaleren.
-
 -   Toetsvragen genereren of hergebruiken.
-
 -   Plagiaatdetectie of monitoring tijdens digitale tentamens.
 
 Bijvoorbeeld: een AI-tool beoordeelt essays op inhoud en taal. Dit kan tijd besparen en studenten sneller feedback geven. Maar: hoe objectief en transparant is die beoordeling?
-
-\
 
 ### **Risico's en regelgeving** {#h.gtlqldf0bkkl_l}
 
 De AI-verordening noemt het onderwijs als een **hoog-risico toepassingsgebied**, vooral bij:
 
 -   Toelating tot onderwijs.
-
 -   Beoordeling van leerresultaten of onderwijsniveau.
-
--   Monitoring tijdens examens.\
-    \
+-   Monitoring tijdens examens.
 
 Dat betekent dat je bij inzet van AI in deze context verplicht bent om:
 
 -   Het systeem kritisch te beoordelen op risico's.
-
 -   Duidelijke uitleg te geven aan gebruikers (docenten én studenten).
-
 -   Te zorgen voor menselijk toezicht: AI mag nooit de enige beoordelaar zijn.
-
 -   Gegevens verantwoord te gebruiken en privacy te waarborgen.
 
 Let op: systemen voor **emotieherkenning in het onderwijs** zijn zelfs verboden, behalve in uitzonderlijke medische of veiligheidscontexten​.
-
-\
 
 ### **Praktisch toepassen** {#h.aatmdde3q0u9_l}
 
 Wat kun jij doen in jouw rol?
 
 -   Stel altijd de vraag: Wat doet het AI-systeem precies, en wie houdt daar toezicht op?
-
 -   Zorg dat er altijd een mens meekijkt bij beslissingen die impact hebben op studenten.
-
 -   Controleer of de aanbieder van de AI-toepassing voldoet aan de AI-verordening.
-
 -   Informeer studenten actief over het gebruik van AI in hun opleiding of toetsing.
 
 Voorbeeld: je werkt met een platform dat toetsvragen automatisch selecteert op basis van eerdere prestaties. Dan moet je weten hoe het systeem tot keuzes komt, of dat eerlijk gebeurt, en of studenten hiervan op de hoogte zijn.
 
-\
-
 ### **Bronnen** {#h.h7danezb4vnl_l}
 
 -   Rijksoverheid. (z.d.). Kunstmatige intelligentie (AI). Geraadpleegd op 30 juni 2025, van https://www.rijksoverheid.nl/onderwerpen/digitalisering/kunstmatige-intelligentie
-
 -   Europese Commissie. (2024). Verordening (EU) 2024/1689 betreffende kunstmatige intelligentie (AI-verordening). Geraadpleegd op 30 juni 2025, van <https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:32024R1689>
 
 ## 7.3 Professionele ontwikkeling en reflectie {#onderwerp-7-3}

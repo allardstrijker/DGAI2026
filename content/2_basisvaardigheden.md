@@ -29,19 +29,14 @@ Prompting vraagt om kritisch denken, duidelijk taalgebruik en een goed begrip va
 Een prompt is een opdracht of vraag die je invoert in een generatieve AI-toepassing. Voorbeelden zijn:
 
 -   Een instructie zoals: \"Schrijf een samenvatting van dit artikel in vijf zinnen.\"
-
 -   Een rolgebonden verzoek zoals: \"Gedraag je als recruiter en stel vijf vragen aan een sollicitant.\"
-
 -   Een creatieve opdracht zoals: \"Genereer een afbeelding van een duurzame stad in 2050.\"
 
 Een goede prompt:
 
 -   is concreet en duidelijk;
-
 -   geeft context of een rol mee;
-
 -   bevat gewenste toon, lengte of vorm;
-
 -   sluit aan bij het doel (informatie, advies, creatie, analyse).
 
 Slechte prompts leiden tot vage of onbruikbare antwoorden. Bijvoorbeeld: \"Wat weet je over dit onderwerp?\" is veel minder effectief dan: \"Leg in begrijpelijke taal uit wat de gevolgen zijn van de AI-verordening voor scholen.\"
@@ -53,11 +48,8 @@ Een duidelijke prompt draagt bij aan verantwoorde inzet van AI. Je voorkomt verk
 **Tips voor effectieve prompting:**
 
 -   Begin klein en bouw op: test eerst met simpele prompts.
-
 -   Experimenteer met verschillende formuleringen.
-
 -   Reflecteer: vergelijk de output met je verwachting en pas je prompt aan.
-
 -   Gebruik formats: bijvoorbeeld "Je bent \[rol\], geef een \[outputtype\] over \[onderwerp\] voor \[doelgroep\]."
 
 **Oefenvraag:**
@@ -81,17 +73,13 @@ De output is nu veel beter bruikbaar. Lisa gebruikt deze versie als basis voor h
 ### **Begrippen** {#h.ksltu0qt7idn_l}
 
 -   **Prompt:** Een invoer die je geeft aan een AI-systeem om een specifieke output te krijgen.
-
 -   **Generatieve AI:** Een vorm van AI die nieuwe inhoud kan maken, zoals tekst, beeld of geluid.
-
 -   **Contextgericht prompting:** Het geven van een duidelijke situatie of rol in je prompt om gerichte output te krijgen.
 
 ### **Bronnen** {#h.za22giguib3i_l}
 
 -   Europese Commissie. (2024). Artificial Intelligence Act. Geraadpleegd op 30 juni 2025, van <https://digital-strategy.ec.europa.eu/en/policies/european-approach-artificial-intelligence> 
-
 -   OpenAI. (z.d.). Prompting Guide. Geraadpleegd op 30 juni 2025, van <https://platform.openai.com/docs/guides/prompting> 
-
 -   Rijksoverheid. (z.d.). Kunstmatige intelligentie (AI). Geraadpleegd op 30 juni 2025, van <https://www.rijksoverheid.nl/onderwerpen/digitalisering/kunstmatige-intelligentie> 
 
 ### Verantwoord prompten {#verantwoord-prompten}
@@ -113,14 +101,11 @@ De AI-verordening benadrukt het belang van transparantie en controle, juist als 
 Generatieve AI-systemen zoals ChatGPT of Gemini kunnen razendsnel samenvattingen, overzichten of antwoorden geven. Maar deze informatie is niet altijd correct of volledig. Soms zijn de bronnen onduidelijk of fictief. Informatievaardigheid met AI betekent dat je:
 
 -   weet wanneer je AI als hulpmiddel kunt gebruiken;
-
 -   controleert waar informatie vandaan komt;
-
 -   kritisch blijft op wat AI presenteert;
-
 -   AI gebruikt om complexe informatie begrijpelijk te maken, zonder die kritiek los te laten.
 
-Voorbeeld:\
+Voorbeeld:  
 Een student verpleegkunde gebruikt AI om te zoeken naar symptomen van een zeldzame aandoening. De AI geeft een plausibel antwoord, maar zonder bronvermelding. De student controleert de informatie in wetenschappelijke databases voordat ze het opneemt in haar verslag.
 
 ### **Informatie beoordelen met behulp van AI** {#h.jcxx7zpw4v0p_l}
@@ -128,9 +113,7 @@ Een student verpleegkunde gebruikt AI om te zoeken naar symptomen van een zeldza
 Je kunt AI ook vragen om informatie te analyseren of te beoordelen:
 
 -   \"Wat zijn sterke en zwakke punten van dit betoog?\"
-
 -   \"Vergelijk de standpunten in deze twee artikelen.\"
-
 -   \"Geef een samenvatting in eenvoudige taal.\"
 
 Maar ook dan geldt: AI reflecteert op basis van patronen, niet op basis van kritisch denken. De gebruiker blijft verantwoordelijk voor de interpretatie en beoordeling.
@@ -138,9 +121,7 @@ Maar ook dan geldt: AI reflecteert op basis van patronen, niet op basis van krit
 Belangrijke vragen:
 
 -   Waarop is de analyse gebaseerd?
-
 -   Kan ik de gebruikte bronnen controleren?
-
 -   Welke perspectieven blijven buiten beeld?
 
 ### **Informatie verwerken met behulp van AI** {#h.uqb72hs5189d_l}
@@ -148,9 +129,7 @@ Belangrijke vragen:
 AI kan helpen bij het structureren en samenvatten van informatie, of bij het herschrijven van teksten voor een andere doelgroep. Bijvoorbeeld:
 
 -   Een AI-samenvatting maken van meerdere bronnen.
-
 -   Een juridische tekst herschrijven in begrijpelijke taal.
-
 -   Een overzicht maken van de argumenten in een debat.
 
 Belangrijk is dat je niet blind overneemt wat AI zegt. Check de feiten en herformuleer met eigen woorden. Je kunt AI dus gebruiken als startpunt, maar nooit als eindproduct zonder kritische reflectie.
@@ -170,18 +149,15 @@ Ze gebruikt AI om relevante zoektermen te vinden en gaat daarna zelf op zoek in 
 ### **Begrippen** {#h.cddvdpa65w5f_l}
 
 -   **Informatievaardigheid:** Het vermogen om informatie te vinden, beoordelen, gebruiken en verwerken.
-
 -   **Bronverificatie:** Het nagaan of een bron echt, betrouwbaar en relevant is.
-
 -   **Generatieve AI:** AI die nieuwe inhoud kan maken op basis van grote hoeveelheden data.
 
 ### **Bronnen** {#h.7jdl0xu8j6lc_l}
 
--   Europese Commissie. (2024). Verordening (EU) 2024/1689 betreffende kunstmatige intelligentie (AI-verordening). Geraadpleegd op 30 juni 2025, van\
+-   Europese Commissie. (2024). Verordening (EU) 2024/1689 betreffende kunstmatige intelligentie (AI-verordening). Geraadpleegd op 30 juni 2025, van  
     <https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:32024R1689>
 
 -   Kennisnet. (2023). Wat betekent AI voor het onderwijs? Geraadpleegd op 30 juni 2025, van <https://www.kennisnet.nl/artikel/wat-betekent-ai-voor-het-onderwijs/> 
-
 -   Netwerk Mediawijsheid. (2023). Slim met AI. Geraadpleegd op 30 juni 2025, van <https://www.mediawijsheid.nl/slim-met-ai/> 
 
 ### Transparantie en markering {#transparantie-en-markering}

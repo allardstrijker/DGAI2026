@@ -35,17 +35,13 @@ Als toekomstig hbo-professional werk je mogelijk met of rondom AI-systemen. Je m
 ### **Wat leer je in dit onderdeel?** {#h.lkygg4djv144_l}
 
 -   Wat ethische dilemma's zijn in relatie tot AI
-
 -   Hoe de AI Act probeert ethische risico's te beperken
-
 -   Hoe jij ethische vragen kunt herkennen en erover kunt reflecteren in je werkveld
 
 ### **Verdieping en bronnen** {#h.aht1hjli8tkh_l}
 
 -   Europese Commissie. (2021). Ethics Guidelines for Trustworthy AI. [Link](https://digital-strategy.ec.europa.eu/en/library/ethics-guidelines-trustworthy-ai)
-
 -   Europese Commissie. (2023). Proposal for a Regulation on Artificial Intelligence (AI Act). [Link](https://artificialintelligenceact.eu/)
-
 -   Moral Machine van MIT (interactieve oefening): [https://www.moralmachine.net](https://www.moralmachine.net/)
 
 ### **Leerdoel bij deze inleiding** {#h.vfcdvortuchd_l}
@@ -65,13 +61,9 @@ In de context van AI betekent dit vaak: technologie die efficiënt werkt, maar t
 Er zijn verschillende waarden die vaak een rol spelen in ethische dilemma's rond AI. Enkele belangrijke:
 
 -   **Rechtvaardigheid**: wordt iedereen eerlijk behandeld?
-
 -   **Transparantie**: is het duidelijk hoe beslissingen tot stand komen?
-
 -   **Autonomie**: houden mensen controle over hun eigen keuzes?
-
 -   **Schadebeperking**: voorkomt het systeem schade aan mensen?
-
 -   **Menselijke waardigheid**: worden mensen niet gereduceerd tot \'data\'?
 
 De Europese Commissie stelt in haar ethische richtlijnen voor betrouwbare AI dat AI altijd moet voldoen aan grondrechten, menselijke controle en uitlegbaarheid (European Commission, 2021).
@@ -81,9 +73,7 @@ De Europese Commissie stelt in haar ethische richtlijnen voor betrouwbare AI dat
 Om AI-dilemma's te kunnen analyseren, kun je gebruik maken van ethische denkkaders. Drie voorbeelden:
 
 -   **Deugdenethiek** (Wat zou een goede professional doen?): de nadruk ligt op de houding of het karakter van de handelende persoon.
-
 -   **Gevolgenethiek** (Wat zijn de gevolgen van mijn keuze?): je beoordeelt een handeling op basis van het resultaat.
-
 -   **Plichtenethiek** (Wat zijn de morele regels?): sommige handelingen zijn goed of fout ongeacht het resultaat.
 
 Door een dilemma vanuit verschillende kaders te bekijken, krijg je een vollediger beeld en kun je bewuster afwegen.
@@ -93,29 +83,20 @@ Door een dilemma vanuit verschillende kaders te bekijken, krijg je een volledige
 De **AI Act** van de Europese Unie probeert expliciet grenzen te stellen aan AI-toepassingen die ethisch risicovol zijn. Er zijn vier risiconiveaus:
 
 -   **Onaanvaardbaar risico** -- verboden toepassingen (zoals manipulatie of sociale scoring)
-
 -   **Hoog risico** -- strenge eisen (zoals AI in HR, zorg, justitie)
-
 -   **Beperkt risico** -- transparantievereisten (zoals chatbots)
-
 -   **Minimaal risico** -- geen aanvullende eisen
 
 De AI Act verplicht ontwikkelaars van AI-systemen om risico's vooraf te analyseren en transparant te zijn over hoe systemen werken. Dat betekent dat ook jij als gebruiker of opdrachtgever van AI alert moet zijn op mogelijke risico's.
-
-\
 
 ### **Leerdoel bij deze uitleg** {#h.5y0dk8wlr3tw_l}
 
 De student kan ethische dilemma's rond AI analyseren aan de hand van waarden, principes en ethische kaders, en benoemen hoe de AI Act grenzen stelt aan risicovolle AI-toepassingen.
 
-\
-
 ### **APA Referenties** {#h.t8foiw5po1d0_l}
 
 -   European Commission. (2021). Ethics Guidelines for Trustworthy AI. <https://digital-strategy.ec.europa.eu/en/library/ethics-guidelines-trustworthy-ai>
-
 -   European Commission. (2023). Proposal for a Regulation on Artificial Intelligence (AI Act). <https://artificialintelligenceact.eu/>
-
 -   Floridi, L. (2021). AI Ethics: The Basics. Oxford University Press.
 
 ## AI Act en ethische grenzen  {#h.4l0tkc8hmn6g_l}
@@ -129,9 +110,7 @@ Dit zijn AI-systemen die de fundamentele rechten van mensen schenden of die mani
 **Voorbeelden:**
 
 -   Een AI-systeem dat burgers 'sociaal rangschikt' op basis van gedrag, kredietwaardigheid of werkethiek, zoals in China gebeurt met sociale scores.
-
 -   AI die kinderen beïnvloedt via speelgoed dat emoties manipuleert (bijvoorbeeld een pop die via spraakherkenning druk uitoefent op een kind).
-
 -   Gezichtsherkenning op straat door overheden zonder wettelijke basis.
 
 **Ethisch dilemma:** Deze toepassingen tasten privacy en autonomie aan. De AI Act verbiedt ze om de menswaardigheid te beschermen.
@@ -143,9 +122,7 @@ AI-toepassingen in deze categorie mogen **wel gebruikt worden**, maar alleen als
 **Voorbeelden:**
 
 -   AI die medische diagnoses stelt.
-
 -   Algoritmes die bepalen of iemand recht heeft op een uitkering.
-
 -   AI die helpt bij het aannemen van personeel (HR-tools).
 
 **Ethisch dilemma:** Als een AI-systeem in de zorg een verkeerde diagnose stelt, wie is er dan verantwoordelijk? De arts? De ontwikkelaar? De zorginstelling?
@@ -159,9 +136,7 @@ Dit zijn AI-systemen die geen ernstige gevolgen hebben, maar waar de gebruiker *
 **Voorbeelden:**
 
 -   Chatbots die klantenservice verlenen.
-
 -   AI-gegenereerde teksten of beelden.
-
 -   Deepfakes die niet als zodanig herkenbaar zijn.
 
 **Ethisch dilemma:** Mag je iemand laten praten met een chatbot zonder te zeggen dat het geen mens is? Hoe voorkom je misleiding?
@@ -175,9 +150,7 @@ AI-toepassingen met een laag risico, die geen duidelijke impact hebben op rechte
 **Voorbeelden:**
 
 -   AI in videogames (tegenstanders die meebewegen).
-
 -   Spamfilters in e-mailprogramma's.
-
 -   Productaanbevelingen op webshops.
 
 **Ethisch dilemma:** Deze toepassingen lijken onschuldig, maar kunnen toch gedrag sturen of voorkeuren beïnvloeden. Bijvoorbeeld: als een webshop bepaalde producten blijft aanbieden, beïnvloedt dat misschien wat jij koopt.
@@ -195,23 +168,16 @@ Je werkt als stagiair of beginnend professional binnen je vakgebied (bijvoorbeel
 **Kies één van de volgende scenario's of gebruik een voorbeeld uit je eigen werkveld:**
 
 1.  Een AI-systeem selecteert automatisch kandidaten voor sollicitatiegesprekken.
-
 2.  Een algoritme voorspelt welke studenten studie-uitval riskeren.
-
 3.  Een gezichtsherkenningscamera wordt geïnstalleerd in een openbare ruimte.
-
 4.  Een chatbot in de zorg geeft medische adviezen zonder toezicht van een arts.
 
 **Opdracht:**
 
 1.  Beschrijf het scenario kort en helder.
-
 2.  Benoem het ethisch dilemma: welke waarden of belangen botsen hier?
-
 3.  Analyseer het dilemma met behulp van minstens twee ethische kaders (bijv. gevolgenethiek, plichtenethiek, deugdenethiek).
-
 4.  Leg uit hoe de **Europese AI Act** van toepassing is op dit scenario (welk risiconiveau, welke verplichtingen?).
-
 5.  Formuleer een beargumenteerd standpunt: hoe zou jij als professional met dit dilemma omgaan?
 
 ### **Leerdoel:** {#h.i987ejgeaiq3_l}

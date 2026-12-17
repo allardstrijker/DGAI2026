@@ -4,16 +4,9 @@
 
 **Naam**
 
-\
-
 **Beschrijving**
 
-\
-
 **Locatie**
-
-\
-\
 
 **Instructies**
 
@@ -26,8 +19,6 @@ Geef aan hoe de indicatoren van de module informatievaardigheden van de Academie
 \- Je past wetenschappelijke bronnen toe en verwerkt deze op een samenhangende manier om de onderzoeksvraag te beantwoorden.
 
  - Je trekt op basis van de resultaten conclusies die de onderzoeksvraag op een gedegen manier beantwoorden. 
-
-\
 
 Hoe kunnen deze gecombineerd kunnen worden met onderwerpen voor AI: 
 
@@ -44,7 +35,5 @@ Hoe kunnen deze gecombineerd kunnen worden met onderwerpen voor AI: 
 \- Innovatie met Generatieve AI 
 
 \- Uitvoeren visie en beleid Neem de module doelen als uitgangspunt.
-
-\
 
 **Gespreksopeningen**

@@ -17,12 +17,9 @@ Gedraag je als toetsontwikkelaar. De toetsen moeten gemaakt zijn voor het hoger 
 ### Gespreksopeningen {#h.wubhc7lr2h6v_l}
 
 -   Maak een meerkeuze toets
-
 -   Maak een casustoets
-
 -   Maak een toets met open vragen
 
-\
 ![Toetsvormen](foto24.webp)
 
 ## **Wat doet de GPT** {#h.5gfl5ndbt08c_l}
@@ -41,28 +38,28 @@ Deze prompt geeft verschillende toetsvormen en hun toepassing voor het hoger ber
 
 Gedraag je als toetsontwikkelaar. Geef voor de volgende toetsvormen een korte beschrijving voor het hoger beroepsonderwijs. Geef aan of de toetsvorm zich richt op kennis, vaardigheden of gedrag.
 
-Arbeidsproef of EPA\
-Beroepsproduct\
-Betoog of essay\
-Blog of website\
-Casustoets\
-Criteriumgericht interview\
-Debat\
-Infographic\
-Onderzoeksverslag\
-Openboektoets\
-Podcast\
-Portfolio\
-Poster of collage\
-Presentatie\
-Procesverslag\
-Prototype\
-Rapport\
-Reflectieverslag\
-Schriftelijke toets\
-Simulatie of practicum\
-Spel\
-Video\
+Arbeidsproef of EPA  
+Beroepsproduct  
+Betoog of essay  
+Blog of website  
+Casustoets  
+Criteriumgericht interview  
+Debat  
+Infographic  
+Onderzoeksverslag  
+Openboektoets  
+Podcast  
+Portfolio  
+Poster of collage  
+Presentatie  
+Procesverslag  
+Prototype  
+Rapport  
+Reflectieverslag  
+Schriftelijke toets  
+Simulatie of practicum  
+Spel  
+Video  
 Voordracht
 
 ## **Voorbeeld** {#h.ciiov0y3p30r_l}
@@ -73,20 +70,11 @@ Een arbeidsproef of EPA (Entrustable Professional Activity) is een praktijkgeric
 
 ## **Gespreksopeningen** {#h.2fmgp9auvk66_l}
 
--   \"Geef een korte beschrijving van de arbeidsproef als toetsvorm in het hoger beroepsonderwijs.\"\
-    \
-
--   \"Welke toetsvormen zijn geschikt om gedrag van studenten te toetsen?\"\
-    \
-
--   \"Hoe kan ik een portfolio inzetten als toetsvorm?\"\
-    \
-
--   \"Wat is het verschil tussen een openboektoets en een schriftelijke toets?\"\
-    \
-
--   \"Beschrijf de toepassing van een simulatie of practicum als toetsvorm.\"\
-    \
+-   \"Geef een korte beschrijving van de arbeidsproef als toetsvorm in het hoger beroepsonderwijs.\"
+-   \"Welke toetsvormen zijn geschikt om gedrag van studenten te toetsen?\"
+-   \"Hoe kan ik een portfolio inzetten als toetsvorm?\"
+-   \"Wat is het verschil tussen een openboektoets en een schriftelijke toets?\"
+-   \"Beschrijf de toepassing van een simulatie of practicum als toetsvorm.\"
 
 ## **Kennis** {#h.13d9ca850wsv_l}
 
@@ -96,8 +84,6 @@ Deze GPT is gebaseerd op actuele inzichten uit het hoger beroepsonderwijs en maa
 
 Onderwijs, Toetsing, Docent, HBO, AI
 
-\
-
 ### Resultaat {#h.fdvsgt9j82ci_l}
 
  Hallo, dit is Bing. Ik kan je helpen met je vraag. 😊
@@ -105,21 +91,13 @@ Onderwijs, Toetsing, Docent, HBO, AI
  Je hebt een lange lijst van toetsvormen gegeven, dus ik zal proberen om ze kort te beschrijven en aan te geven of ze zich richten op kennis, vaardigheden of gedrag. Ik kan niet alle details geven vanwege de beperkte schermgrootte, dus als je meer wilt weten over een specifieke toetsvorm, kun je me dat vragen.
 
 -    - Arbeidsproef of EPA: een toetsvorm waarbij de student een beroepstaak uitvoert in een authentieke of gesimuleerde situatie, bijvoorbeeld het verzorgen van een patiënt, het ontwerpen van een product of het geven van een advies. Deze toetsvorm richt zich vooral op vaardigheden en gedrag².
-
 -   \- Beroepsproduct: een toetsvorm waarbij de student een product oplevert dat relevant is voor zijn of haar beroepsveld, bijvoorbeeld een rapport, een ontwerp, een plan of een prototype. Deze toetsvorm kan zich richten op kennis, vaardigheden en gedrag, afhankelijk van de criteria en de inhoud van het product².
-
 -   \- Betoog of essay: een toetsvorm waarbij de student een schriftelijk stuk levert waarin hij of zij een standpunt inneemt, onderbouwt en verdedigt over een bepaald onderwerp. Deze toetsvorm richt zich vooral op kennis en vaardigheden².
-
 -   \- Blog of website: een toetsvorm waarbij de student een online platform creëert en onderhoudt waarop hij of zij informatie, meningen, ervaringen of creaties deelt met een beoogd publiek. Deze toetsvorm kan zich richten op kennis, vaardigheden en gedrag, afhankelijk van de criteria en de inhoud van het platform².
-
 -   \- Casustoets: een toetsvorm waarbij de student situaties uit het werkveld krijgt voorgelegd, waarop hij of zij een analyse, reactie of vervolg moet geven. Deze toetsvorm is geschikt voor het toetsen van leeruitkomsten van een hoger taxonomisch niveau. Meestal wordt een casus gecombineerd met open vragen²³.
-
 -   \- Criteriumgericht interview: een mondelinge toets waarbij de student vragen moet beantwoorden over zijn of haar leerproces, portfolio of beroepsproduct. Deze toets richt zich vooral op gedrag en reflectie².
-
 -   \- Debat: een mondelinge toets waarbij de student moet deelnemen aan een discussie over een controversieel onderwerp met andere studenten of docenten. Deze toets richt zich vooral op vaardigheden en gedrag².
-
 -   \- Infographic: een visuele toets waarbij de student informatie moet presenteren in de vorm van grafieken, diagrammen, iconen of symbolen. Deze toets richt zich vooral op kennis en vaardigheden².
-
 -   \- Onderzoeksverslag: een schriftelijke toets waarbij de student een onderzoek moet rapporteren dat hij of zij heeft uitgevoerd of waaraan hij of zij heeft meegewerkt. Deze toets richt zich vooral op kennis en vaardigheden
 
 Bron: Gesprek met Bing, 27-3-2023(1) Het kiezen van een passende toetsvorm \| toetsing. <https://husite.nl/toetsing-nieuw/toetscyclus/constructie/het-kiezen-van-een-passende-toetsvorm/> Geopend 27-3-2023.
@@ -127,5 +105,3 @@ Bron: Gesprek met Bing, 27-3-2023(1) Het kiezen van een passende toetsvorm \| to
 \(2\) Toets wijzer - Onderwijsraad. <https://www.onderwijsraad.nl/binaries/onderwijsraad/documenten/adviezen/2018/12/13/toets-wijzer/Toets-wijzer-internet.pdf> Geopend 27-3-2023.
 
 \(3\) VERANTWOORD TOETSEN EN BESLISSEN IN HET HOGER BEROEPSONDERWIJS. <https://www.universiteitenvannederland.nl/files/documenten/Domeinen/Onderwijs/Conferentie%20Examencommissies/IV%20achtergrondinformatie%20toetsbekwaamheid%20-%20Hanze.pdf> Geopend 27-3-2023.
-
-\

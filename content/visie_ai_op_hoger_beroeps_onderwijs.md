@@ -53,5 +53,3 @@ We stimuleren eigenaarschap en samenwerking, met aandacht voor het zichtbaar mak
 ## Tot slot {#h.d3e7djqxnapc_l}
 
 Deze visie is geen eindpunt, maar een gezamenlijk vertrekpunt. We nodigen alle collega's, studenten en partners uit om mee te denken, te proberen en te bouwen aan een hbo waarin AI bijdraagt aan kwaliteit, inclusiviteit en beroepskracht. Samen maken we keuzes die passen bij onze waarden, onze studenten en de toekomst van het hoger beroepsonderwijs.
-
-\
